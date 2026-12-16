@@ -3,17 +3,17 @@
     <channel>
         <title>codeCanvas</title>
         <item>
-            <title>1.67.0</title>
-            <pubDate>Thu, 10 Dec 2026 13:25:10 -0300</pubDate>
-            <sparkle:version>202612101315</sparkle:version>
-            <sparkle:shortVersionString>1.67.0</sparkle:shortVersionString>
+            <title>1.68.0</title>
+            <pubDate>Wed, 16 Dec 2026 17:25:23 -0300</pubDate>
+            <sparkle:version>202612161715</sparkle:version>
+            <sparkle:shortVersionString>1.68.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul>
-  <li><b>Os modelos novos aparecem na escolha de modelo do canvas.</b> O Fable no Claude Code, o GPT-6.2 Sol, o GPT-6.2 Astra e o GPT-6.1 Terra no Codex, e o Grok 4.7 e o 4.6 no Grok.</li>
-  <li><b>A voz que lê os avisos passa a ter o timbre da Nina.</b> A voz antiga deixa de existir em janeiro, e a nova é a Marin, a mesma da conversa (dá para trocar em Configurações → Voz). E o comando de voz passa a entender as suas ordens com um modelo que acerta mais e custa um quarto do anterior.</li>
+  <li><b>Mais de uma conta do Telegram no mesmo Mac.</b> Em Configurações › Telegram, <b>Adicionar outra conta</b> mostra o código na gaveta; leia com o Telegram da outra conta e ela entra ao lado da primeira, com um apelido e uma cor que você escolhe. Um trilho à esquerda da gaveta troca de conta com um clique, com o número de não lidas de cada uma, e a caixa de texto diz <b>em nome de quem</b> você está escrevendo, para nunca responder o cliente pela conta pessoal. Cada conta tem os próprios avisos e ajustes, e a conversa que você destaca para o canvas continua presa à conta dela. Com uma conta só, nada muda.</li>
+  <li><b>Os agentes e a Nina também usam a segunda conta, e perguntam quando não sabem qual.</b> Ligue &quot;Os agentes e a Nina usam o Telegram&quot; nos ajustes da conta (uma conta nova começa desligada) e peça pelo nome: <i>&quot;manda no Telegram do trabalho pro Bruno que já vou&quot;</i>. Sem dizer a conta, eles acham a conversa onde ela estiver; se ela existir nas duas, perguntam antes de escrever, em vez de escolher.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.67.0.dmg" length="93055174" type="application/octet-stream" sparkle:edSignature="ip87/QASo7lDofsXyURSn1bQexQrATFd1p1i+v4+I4SaDBGHZ6sWRSeBE4bNdI2m+B7pdC9BOF90sEVcRL6CBQ=="/>
+            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.68.0.dmg" length="93252660" type="application/octet-stream" sparkle:edSignature="jdgB+ewO9GOXJQHtlNgVnN/e00nWLHE/0lZWTAGCkImCBf5bc4XzhGJBSvqtjltEFeswC+elLX1fx2yfPB8IBQ=="/>
         </item>
     </channel>
 </rss>
