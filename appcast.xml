@@ -3,17 +3,18 @@
     <channel>
         <title>codeCanvas</title>
         <item>
-            <title>1.68.0</title>
-            <pubDate>Wed, 16 Dec 2026 17:25:23 -0300</pubDate>
-            <sparkle:version>202612161715</sparkle:version>
-            <sparkle:shortVersionString>1.68.0</sparkle:shortVersionString>
+            <title>1.69.0</title>
+            <pubDate>Fri, 18 Dec 2026 20:49:39 -0300</pubDate>
+            <sparkle:version>202612182039</sparkle:version>
+            <sparkle:shortVersionString>1.69.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul>
-  <li><b>Mais de uma conta do Telegram no mesmo Mac.</b> Em Configurações › Telegram, <b>Adicionar outra conta</b> mostra o código na gaveta; leia com o Telegram da outra conta e ela entra ao lado da primeira, com um apelido e uma cor que você escolhe. Um trilho à esquerda da gaveta troca de conta com um clique, com o número de não lidas de cada uma, e a caixa de texto diz <b>em nome de quem</b> você está escrevendo, para nunca responder o cliente pela conta pessoal. Cada conta tem os próprios avisos e ajustes, e a conversa que você destaca para o canvas continua presa à conta dela. Com uma conta só, nada muda.</li>
-  <li><b>Os agentes e a Nina também usam a segunda conta, e perguntam quando não sabem qual.</b> Ligue &quot;Os agentes e a Nina usam o Telegram&quot; nos ajustes da conta (uma conta nova começa desligada) e peça pelo nome: <i>&quot;manda no Telegram do trabalho pro Bruno que já vou&quot;</i>. Sem dizer a conta, eles acham a conversa onde ela estiver; se ela existir nas duas, perguntam antes de escrever, em vez de escolher.</li>
+  <li><b>Um CanvaBot passa a enxergar o que você liga depois.</b> Ligou ou instalou um conector com o bot já criado, ou mudou as instruções ou o modelo dele? No próximo pedido ele volta com a mudança e com a conversa inteira, sem você fazer nada.</li>
+  <li><b>Dá para reiniciar um bot.</b> No menu do cartão dele: <b>Reiniciar</b> encerra o que estiver rodando e o traz de volta com a conversa (serve para o que travou), e <b>Começar do zero</b> esquece a conversa e mantém as notas e os aprendizados.</li>
+  <li><b>Comande os agentes pelas Mensagens Salvas de qualquer conta.</b> O &quot;@Apolo roda os testes&quot; passa a valer em cada conta que tiver a opção ligada, e a resposta volta para as Salvas da conta de onde veio o pedido.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.68.0.dmg" length="93252660" type="application/octet-stream" sparkle:edSignature="jdgB+ewO9GOXJQHtlNgVnN/e00nWLHE/0lZWTAGCkImCBf5bc4XzhGJBSvqtjltEFeswC+elLX1fx2yfPB8IBQ=="/>
+            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.69.0.dmg" length="93275849" type="application/octet-stream" sparkle:edSignature="3noRY7B2kc71/e7fXuLZ6HuBKIoxNyzEKbZhNk3hk7R/ZfJr78CrOLXNDwS0Vws2PMJOOEICvNc7RDOxVCgaDg=="/>
         </item>
     </channel>
 </rss>
