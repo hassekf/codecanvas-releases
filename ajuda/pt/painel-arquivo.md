@@ -28,6 +28,14 @@ Um arquivo já aberto não gera um segundo painel: o que existe é trazido para 
 - **Clique direito**: **Abrir para ler**, **Copiar caminho**, **Copiar caminho relativo**, **Mandar
   para…** (a um agente deste canvas, sem passar pela área de transferência) e **Revelar no Finder**.
 
+A gaveta ocupa a lateral esquerda e o canvas se ajusta ao lado dela — nada fica por cima da árvore.
+Clicar em qualquer lugar fora dela a fecha, e o clique ainda faz o que ia fazer.
+
+- **O pino no topo** a fixa: fixada, ela não fecha ao clicar fora e volta aberta na próxima vez que
+  o app abrir. A escolha vale para todos os projetos.
+- **A bolinha no botão da pastinha**, no rodapé, aparece enquanto houver arquivo anexado — inclusive
+  com a gaveta fechada.
+
 ## O que o painel mostra
 
 - **Markdown** vem renderizado. O botão do cabeçalho alterna entre **Ver o fonte** e **Ver

@@ -30,6 +30,9 @@ Dragging by the header moves the panel. Clicking it brings the panel to the fron
   the right. It does not appear on a detached panel. By voice, *"focus on Perseu"* and *"unfocus"*
   do the same.
 - **Minimize**: puts the panel on the [shelf](minimizar-e-a-estante), with its content alive.
+- **Full screen**: puts one panel alone on screen, taking up everything. The others go out of
+  sight and come back when you restore. By voice, *"maximize Perseu"* and *"restore"*. It is not
+  the same as spotlighting: there the others stay visible in the column beside it.
 - **Close**: takes the panel off the canvas. A closed agent is dismissed, not deleted: see
   [creating and closing](criar-e-fechar).
 

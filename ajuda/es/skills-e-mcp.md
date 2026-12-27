@@ -59,9 +59,10 @@ desactívala.
 
 ## Lo que cuesta cada servidor
 
-- **HTTP**: el servidor es compartido y no cuesta ningún proceso por agente.
-- **Proceso**: levanta un proceso por agente, unos 60 MB cada uno. Con seis agentes en pantalla, son
-  seis procesos de ese servidor.
+- **HTTP**: el servidor es remoto y no levanta ningún proceso.
+- **Proceso**: corre en tu máquina, con unos 60 MB. En Claude Code uno solo atiende a todos los agentes,
+  menos los que controlan un navegador o la pantalla, que levantan uno por agente. Consulta
+  [Ajustes · MCP](ajustes-mcp).
 
 El servidor MCP del propio CanvasCode queda fuera de esa cuenta: es uno solo, dentro de la app,
 compartido por todos los agentes.

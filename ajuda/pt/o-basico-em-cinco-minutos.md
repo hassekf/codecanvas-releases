@@ -27,6 +27,15 @@ nivel: basico
 3. [Escolher o projeto](escolher-o-projeto).
 4. [O primeiro agente](primeiro-agente).
 
+## A ajuda dentro do app
+
+`⌘K` e **ajuda** abre este manual num painel do canvas, no idioma em que o app está. É a mesma
+ajuda que você lê no site, e ela é um por canvas: pedir de novo traz para a frente a que já está
+aberta.
+
+Como ela vem do site, o texto está sempre atualizado, mesmo numa versão do app instalada há meses.
+Sem internet, o painel diz que não conseguiu carregar.
+
 ## As teclas
 
 | Tecla | O que faz |

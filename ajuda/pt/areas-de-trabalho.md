@@ -21,9 +21,9 @@ escolha de agrupar ou não os agentes em abas.
 - **Menu do botão direito da aba → Renomear…**: o mesmo.
 - **Por voz**: *"cria uma área pro front"*.
 
-A barra de abas aparece mesmo com uma área só. Ela some quando a barra de frentes está encaixada e
+A barra de abas aparece mesmo com uma área só. Ela some quando a barra de trabalhos está encaixada e
 a opção **Esconder as abas de área quando ela estiver encaixada** está ligada, em
-**Configurações → Interface**; ali a própria barra de frentes lista as áreas e troca entre elas.
+**Configurações → Interface**; ali a própria barra de trabalhos lista as áreas e troca entre elas.
 
 ## Trocar de área
 
@@ -74,7 +74,7 @@ trabalhando escondidos. **Separar os agentes em painéis** desfaz.
 - **O ⌘K** acha painéis de todas as áreas. Veja [busca e comandos](busca-e-comandos).
 - **A lista de agentes** e as perguntas do tipo *"quem está trabalhando?"* respondem pelo projeto
   inteiro.
-- **A barra de frentes** (**⌘⇧F**) mostra as áreas como seções. Veja
+- **A barra de trabalhos** (**⌘⇧F**) separa os trabalhos por área, se você quiser. Veja
   [worktrees e isolamento](worktrees-e-isolamento).
 - **A estante** mostra uma área por vez, escolhida no seletor do topo. Veja
   [minimizar e a estante](minimizar-e-a-estante).

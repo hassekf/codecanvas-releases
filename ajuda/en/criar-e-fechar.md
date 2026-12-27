@@ -68,16 +68,23 @@ its name becomes available again. The conversation folder stays on disk.
 
 ## Agents that sleep
 
-In **Settings → Agents**, **Hibernate idle agents** is off. Turned on, an agent with no activity for
+In **Settings → Agents**, **Hibernate idle agents** is on by default. An agent with no activity for
 the time set in **Sleep after** is shut down, the panel stays in place with a **Wake up** button, and
 the conversation resumes from where it stopped when the agent comes back. Whatever was written in
 that terminal until then is lost.
 
 - **Sleep after** ranges from 5 minutes to 8 hours, and comes at 1 hour. The clock resets with each
   tool the agent uses, each prompt you send and whenever you open its panel.
-- **Never sleep**: whoever is working, whoever is waiting for an answer from you, and the selected
-  panel in the canvas you are looking at.
+- **Never sleep**: whoever is working, whoever is waiting for an answer from you, whoever left a command
+  running in the background or set a time to come back, and the selected panel in the canvas you are
+  looking at.
 - **Sending a prompt wakes the agent** and delivers the message, without going through the button.
+
+## Reloading an agent
+
+Right-click the panel and choose **Reload agent**. It restarts and comes back in the same conversation.
+Use it when you turn on an MCP server with the agent already open: that is how it starts seeing the new
+tools. While the agent is working, the option is unavailable.
 
 ## When the API knocks an agent down
 

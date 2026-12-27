@@ -74,7 +74,7 @@ of sight. **Split the agents back into panels** undoes it.
 
 - **⌘K** finds panels from every area. See [search and commands](busca-e-comandos).
 - **The agent list** and questions like *"who is working?"* answer for the whole project.
-- **The workstreams sidebar** (**⌘⇧F**) shows the areas as sections. See
+- **The workstreams sidebar** (**⌘⇧F**) splits the work by area, if you want. See
   [worktrees and isolation](worktrees-e-isolamento).
 - **The shelf** shows one area at a time, chosen in the picker at its top. See
   [minimizing and the shelf](minimizar-e-a-estante).

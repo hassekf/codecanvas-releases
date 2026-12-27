@@ -48,6 +48,34 @@ pode, com a voz do sistema; sem as duas, não fala.
 Com os três desligados, o cartão mostra "silêncio" e tudo o que seria falado vira notificação na
 tela. O ditado continua funcionando: ele é transcrição, não fala.
 
+## A sua voz
+
+Um cartão à parte, logo abaixo dos três eixos. Ele usa a voz que você clonou no
+[Voicebox](https://voicebox.sh), um app gratuito que roda na sua máquina, e fala com o servidor local
+dele. Escolhida, ela vem **antes** da voz natural na cascata.
+
+- **Ouvir** prova a voz com uma frase de exemplo. Use antes de ligar: é aqui que você descobre quanto
+  ela demora na sua máquina.
+- **Procurar** relê a lista de vozes. Clonou uma voz nova no Voicebox agora há pouco? Clique aqui.
+- **Motor** escolhe qual sintetizador do Voicebox fala. Ele muda o timbre e a espera: um sai rápido
+  e descaracteriza a voz, outro é fiel e demora mais. Em branco, vale o padrão do Voicebox.
+- **Endereço** é onde o Voicebox atende. Só mude se você roda o servidor dele por fora do app.
+- **Limpar preparados** apaga os avisos já sintetizados desta voz.
+
+O interruptor só liga depois de você escolher uma voz na lista. Se o Voicebox estiver fechado, o
+cartão avisa e os avisos continuam saindo pelas outras vozes.
+
+Esta voz é mais lenta que as outras: de um a nove segundos por aviso, conforme o motor de síntese que
+você escolheu dentro do Voicebox.
+
+### Preparar os avisos de antemão
+
+Ligado, o app sintetiza em segundo plano os avisos que já sabe que vai dizer, enquanto o agente ainda
+trabalha. O aviso de que um agente terminou sai então sem espera nenhuma.
+
+O que ele não prepara é o que não dá para adivinhar: quando a Nina lê o que o agente respondeu, aquela
+frase é sintetizada na hora.
+
 ## Os avisos falados
 
 Em Configurações → Voz. Valem para os avisos e para a confirmação do modo comando, não para a Nina.

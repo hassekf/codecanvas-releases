@@ -44,6 +44,15 @@ encima.
 - **El zoom del lienzo cambia el tamaño de la fuente**, no la escala de la imagen. El número de
   columnas se mantiene prácticamente igual en cualquier zoom, y el texto no se reajusta al acercar o
   alejar.
+- **Color de la consola**: de qué lado vive el rectángulo donde el programa escribe. **Seguir el
+  tema** es lo predeterminado, y deja la consola clara en el tema Marfim y oscura en los demás.
+  **Oscuro** y **Claro** valen en cualquier tema, para quien quiera lo contrario: una terminal
+  nocturna en una app clara, o una terminal de papel en una oscura. La **cor de fondo de la consola**
+  es tu color, en lugar del papel y del carbón, y el texto se ajusta solo a lo que elijas. La
+  terminal de vidrio — aquella en la que el fondo de pantalla aparece a través del texto — ocurre
+  cuando la consola está oscura dentro de un tema oscuro y sin color propio. Cambiar de lado cambia
+  también los colores que los programas usan para escribir, así que una consola clara sigue siendo
+  legible.
 - **Fuente y tamaño de partida**: Ajustes → Terminal. Solo se ofrecen fuentes monoespaciadas, y la
   elección vale para todos los terminales y agentes de la app, incluidos los que están fuera de
   vista.

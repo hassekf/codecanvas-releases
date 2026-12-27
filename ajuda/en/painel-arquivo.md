@@ -28,6 +28,14 @@ A file already open does not create a second panel: the existing one is brought 
 - **Right-click**: **Open to read**, **Copy path**, **Copy relative path**, **Send to…** (to an agent
   on this canvas, without going through the clipboard) and **Reveal in Finder**.
 
+The drawer takes the left side and the canvas fits in next to it — nothing sits on top of the tree.
+Clicking anywhere outside closes it, and the click still does what it was going to do.
+
+- **The pin at the top** fixes it in place: pinned, it no longer closes on an outside click and
+  comes back open the next time the app starts. The choice applies to every project.
+- **The dot on the folder button**, in the footer, shows while a file is attached — even with the
+  drawer closed.
+
 ## What the panel shows
 
 - **Markdown** comes rendered. The header button toggles between the source and the rendered text,

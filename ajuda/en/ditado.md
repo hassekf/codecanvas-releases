@@ -33,6 +33,8 @@ The rules are fixed, with no model deciding:
 - **Any other sentence**: goes to the selected agent. With a single agent on the canvas, it goes to
   that one.
 - **With [the written conversation](a-nina-por-texto) open**: lands in its field.
+- **With [a Telegram panel](painel-telegram) selected**, showing a chat: lands in its text box,
+  without sending. Enter is yours.
 
 The name is matched ignoring accents and case. The dictation window shows the destination next to the
 text, or "sem destino" when there is nobody to send to. **A file selected on the canvas travels with

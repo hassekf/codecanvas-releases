@@ -45,6 +45,26 @@ A system shell running in this canvas's project folder, with no agent on top of 
 - **Font family and starting size**: Settings → Terminal. Only monospaced fonts are offered, and the
   choice applies to every terminal and agent in the app, including the ones out of sight.
 
+## The color
+
+In **Settings → Terminal**, and it applies to every terminal and agent in the app.
+
+- **Console color**: which side the rectangle where the program writes lives on. **Follow the theme**
+  is the default, and leaves the console light in the Marfim theme and dark in the others. **Dark**
+  and **Light** hold in any theme, for whoever wants the opposite — a night terminal in a light app,
+  or a paper terminal in a dark one.
+- **Console background color**: your own color, in place of paper and charcoal. The text adjusts
+  itself to whatever you pick: light on a dark background, dark on a light one. **Default** gives
+  back the color of the side in force.
+- **The glass terminal** — the one where the wallpaper shows through the text — happens when the
+  console is dark inside a dark theme, and has no background color of its own. In any other
+  combination the background is painted, because translucent text over a light wallpaper cannot be
+  read.
+
+Switching sides also switches the colors programs use to write, so a light console stays legible:
+the yellow of a warning and the white of a highlight do not vanish into the paper. Below the picker
+there is a sample with the colors that will actually apply.
+
 ## Commands that never end
 
 An agent running a dev server, a file watcher or any command that does not return gets stuck on it.

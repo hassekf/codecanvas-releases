@@ -66,16 +66,22 @@ nombre queda libre otra vez. La carpeta de la conversación sigue en el disco.
 
 ## Agentes que duermen
 
-En **Ajustes → Agentes**, **Hibernar agentes inactivos** viene desactivado. Activado, el agente sin
+En **Ajustes → Agentes**, **Hibernar agentes inactivos** viene activado. El agente sin
 actividad por el tiempo definido en **Dormir después de** se cierra, el panel queda con un botón
 **Despertar**, y la conversación se reanuda donde quedó cuando el agente vuelve. Lo que estaba
 escrito en esa terminal hasta ahí se pierde.
 
 - **Dormir después de** va de 5 minutos a 8 horas, y viene en 1 hora. El reloj se reinicia con cada
   herramienta que el agente usa, con cada prompt que envías y siempre que abres su panel.
-- **Nunca duermen**: quien está trabajando, quien espera una respuesta tuya, y el panel seleccionado
-  en el lienzo que estás viendo.
+- **Nunca duermen**: quien está trabajando, quien espera una respuesta tuya, quien dejó un comando en
+  segundo plano o marcó una hora para volver, y el panel seleccionado en el lienzo que estás viendo.
 - **Enviar un prompt despierta al agente** y entrega el mensaje, sin pasar por el botón.
+
+## Recargar un agente
+
+Haz clic derecho en el panel y elige **Recargar agente**. Se reinicia y vuelve en la misma conversación.
+Úsalo cuando enciendas un servidor MCP con el agente ya abierto: así empieza a ver las herramientas
+nuevas. Mientras el agente trabaja, la opción no está disponible.
 
 ## Cuando la API tumba a un agente
 

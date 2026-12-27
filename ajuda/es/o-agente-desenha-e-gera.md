@@ -81,6 +81,19 @@ La imagen nace en el lienzo, en espacio libre al lado del panel de quien la pidi
 - Generar imágenes usa tu clave de OpenAI, la misma de la voz. Sin ella, el agente recibe el aviso de
   que falta la clave.
 
+## Pegar una imagen que ya existe
+
+No toda imagen hay que dibujarla. Di dónde está y el agente la pega en el lienzo, al lado de su
+panel: un archivo del proyecto, un archivo en cualquier carpeta del ordenador, o una dirección de
+internet.
+
+- *"Coge el logo de assets y ponlo aquí al lado."*, *"pega la captura que acabas de hacer"*, *"trae
+  esa foto de mis Descargas"*, *"busca una referencia de esto en la web y pégala aquí"*.
+- Puede poner leyenda a cada imagen, lo que ayuda cuando pega varias de una vez.
+- Entran PNG, JPEG, HEIC, GIF, TIFF, BMP y WebP; SVG y PDF, no.
+- No cuesta nada y no usa tu clave: no se genera nada.
+- La imagen entra en la [galería](painel-galeria) como pegada.
+
 ## Las referencias que pegaste
 
 Las imágenes que pegas o arrastras al lienzo quedan disponibles para los agentes. Un agente lista

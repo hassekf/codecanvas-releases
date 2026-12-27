@@ -86,6 +86,10 @@ El interruptor es **Sello de pull request**, en
 [configuración de los agentes](ajustes-agentes). Desactivado, no aparece ningún sello y la app deja
 de consultar a GitHub sobre tus PRs.
 
+**Cuando una PR termina, el sello lo cuenta y luego se calla.** Integrada o cerrada sin integrar,
+aparece por un día — y se va antes si haces clic en él y dices que ya lo viste. Es lo que impide que
+un trabajo terminado quede fijo en la cabecera de un agente que ya está en otra cosa.
+
 ## Qué exigen las pestañas Issues y PRs
 
 Hablan con GitHub a través de `gh`, su herramienta de línea de comandos, usando la sesión que ya

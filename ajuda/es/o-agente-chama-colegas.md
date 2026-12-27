@@ -34,17 +34,25 @@ Un agente crea otros agentes en el lienzo, un panel por agente, cada uno con su 
 
 - **Leer un agente**: la tarea que recibió, lo que ya hizo y lo que dijo por último. Cualquier agente
   del proyecto puede leer a cualquier otro.
-- **Listar los agentes del proyecto**: los que están en pantalla y los que fueron descartados, con la
-  última misión de cada uno.
+- **Listar los agentes del proyecto**: los abiertos (en pantalla o en el estante, con el área de cada
+  uno) y los cerrados, con la última misión de cada uno.
 
 ## Hablar con los colegas
 
-El mensaje solo alcanza a quien tiene vínculo: a quien el agente trajo, y a quien lo trajo a él.
+Por defecto, el mensaje solo alcanza a quien tiene vínculo: a quien el agente trajo, y a quien lo
+trajo a él. Con **Conversación libre entre agentes** activada en Configuración → Agentes, alcanza a
+cualquier agente del proyecto, en cualquier área. Ver [configuración de los agentes](ajustes-agentes).
 
 - **Por ahí vuelve el resultado.** Un agente que recibió una tarea de otro responde por esa vía al
   terminar, incluso cuando salió mal.
 - El mensaje lleva un resumen corto y la ruta de los archivos producidos, no su contenido.
-- Ningún agente manda tarea a quien no trajo.
+- **Quien envía dice si quiere respuesta.** Cuando lo que pediste depende de algo que vuelve del otro
+  agente, pide respuesta, y el otro responde una vez. Cuando es solo un aviso, el otro no responde, ni
+  para agradecer. Una respuesta nunca pide otra respuesta.
+- **Un agente minimizado recibe** como cualquier otro, y empieza a trabajar sin salir del estante.
+- **Un agente cerrado no recibe.** Cuando pides hablar con él, el agente lo trae de vuelta a la
+  pantalla, con toda su conversación, y el mensaje sale cuando esté listo.
+- Con la conversación libre desactivada, ningún agente manda tarea a quien no trajo.
 
 ## Descartar
 

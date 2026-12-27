@@ -27,8 +27,10 @@ their own panel, terminal and name, and each one can be from a different agent p
 - **Whoever opened them is woken once**, when every agent of that request has answered.
 - **Whoever opened them can dismiss** the agents it brought. The panel disappears and the memory
   stays stored.
-- **Nobody commands an agent they did not bring.** An agent can read what another one received, what
-  it has done and what it said last, but only talks to whoever brought it or to whoever it brought.
+- **Nobody commands an agent they did not bring**, unless you turn on **Open conversation between
+  agents** in Settings → Agents. Off, an agent can read what another one received, what it has done
+  and what it said last, but only talks to whoever brought it or to whoever it brought. On, any agent
+  in the project talks to any other.
 
 ## The subagent panels
 

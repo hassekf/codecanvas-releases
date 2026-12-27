@@ -31,6 +31,9 @@ Arrastar pelo cabeçalho move o painel. Clicar nele traz o painel para a frente 
   direita. Não aparece em painel solto da grade. Por voz, *"foco no Perseu"* e *"desfoca"* fazem o
   mesmo.
 - **Minimizar**: guarda o painel na [estante](minimizar-e-a-estante), com o conteúdo vivo.
+- **Tela cheia**: põe um painel sozinho na tela, ocupando tudo. Os outros saem de vista e
+  voltam quando você restaura. Por voz, *"maximiza o Perseu"* e *"restaura"*. Não é o mesmo
+  que destacar: ali os outros continuam visíveis na coluna ao lado.
 - **Fechar**: tira o painel do canvas. Um agente fechado é dispensado, não apagado: veja
   [criar e fechar](criar-e-fechar).
 

@@ -33,6 +33,8 @@ Las reglas son fijas, sin ningún modelo decidiendo:
 - **"Foco no Marshall"**: destaca su panel, sin enviar texto.
 - **Cualquier otra frase**: va al agente seleccionado. Con un único agente en el lienzo, va a ese.
 - **Con [la conversación escrita](a-nina-por-texto) abierta**: cae en su campo.
+- **Con [un panel de Telegram](painel-telegram) seleccionado**, mostrando una conversación: cae en
+  su caja de texto, sin enviar. El Enter es tuyo.
 
 El nombre se reconoce ignorando acentos y mayúsculas. La ventanita del dictado muestra el destino al
 lado del texto, o "sem destino" cuando no hay a quién mandarlo. **Un archivo seleccionado en el lienzo

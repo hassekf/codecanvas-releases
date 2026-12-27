@@ -21,7 +21,9 @@ Os servidores que vieram do registro, pelo CanvasCode.
 Os servidores que você instalou por fora, na sua conta do programa de agente ou no próprio projeto.
 O CanvasCode não os altera: aqui só se escolhe usá-los ou não neste canvas.
 
-- **Todos vêm ligados.** Desligar um deixa de subi-lo para os próximos agentes deste projeto.
+- **Num projeto novo, os HTTP vêm ligados e os que sobem processo vêm desligados.** Ligue só os que
+  este projeto usa. Projetos criados antes dessa regra continuam com todos ligados.
+- **Desligar os que sobem processo**, abaixo da lista, desliga todos eles de uma vez.
 - **Religar todos** volta ao estado de herdar a lista inteira, e um servidor novo que você configurar
   por fora entra sozinho.
 - **Sem nenhum servidor configurado por fora**, a seção diz isso.
@@ -30,8 +32,18 @@ O CanvasCode não os altera: aqui só se escolhe usá-los ou não neste canvas.
 
 Cada linha traz uma etiqueta.
 
-- **HTTP**: o servidor é compartilhado e não custa nada por agente.
-- **Processo**: sobe um processo por agente, cerca de 60 MB cada. Com seis agentes na tela, são seis.
+- **HTTP**: o servidor é remoto e não custa nada por agente.
+- **Um para todos**: sobe um processo só, que atende todos os agentes do Claude Code, em todo projeto.
+- **Um por projeto**: um processo para cada projeto. É o caso de quem trabalha na pasta do projeto.
+- **Um por agente**: cerca de 60 MB para cada agente. É o caso de quem controla um navegador ou a tela.
+
+O app escolhe sozinho. Para mudar, clique na etiqueta: a escolha vale para aquele servidor em todos os
+projetos, a partir de quando você salva. A etiqueta **processo**, sem menu, é um servidor do repositório,
+que o Claude Code só sobe depois da sua aprovação, um por agente.
+
+Um servidor dividido não fecha quando você fecha um agente. Ele sai depois de dez minutos sem uso e volta
+sozinho quando alguém precisa dele. Para voltar a um processo por agente em tudo, desligue **Dividir os
+servidores MCP** em [Configurações › Agentes](ajustes-agentes).
 
 O servidor MCP do próprio CanvasCode, que dá ao agente os painéis, o navegador e as suas listas, não
 entra nessa conta: é um só, dentro do app, compartilhado por todos os agentes.

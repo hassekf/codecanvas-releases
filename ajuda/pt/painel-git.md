@@ -80,6 +80,10 @@ agente, no rodapé e no cabeçalho da aba Git. Sem PR aberto, o selo não ocupa 
 O interruptor é **Selo de pull request**, em [configurações dos agentes](ajustes-agentes).
 Desligado, nenhum selo aparece e o app deixa de consultar o GitHub sobre as suas PRs.
 
+**Quando a PR acaba, o selo conta e depois se cala.** Integrada ou fechada sem integrar, ela aparece
+por um dia — e some antes disso se você clicar no selo e disser que já viu. É o que impede um
+trabalho concluído de ficar preso no cabeçalho de um agente que já está em outra coisa.
+
 ## O que as abas Issues e PRs exigem
 
 Elas falam com o GitHub pelo `gh`, a ferramenta de linha de comando dele, usando o login que já

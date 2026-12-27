@@ -21,8 +21,9 @@ The servers that came from the registry, through CanvasCode.
 The servers you installed outside the app, in your agent program's account or in the project itself.
 CanvasCode does not change them: here you only choose to use them on this canvas or not.
 
-- **They all come enabled.** Turning one off stops it from being spawned for this project's next
-  agents.
+- **In a new project, the HTTP ones come on and the ones that spawn a process come off.** Turn on only
+  what this project uses. Projects created before this rule still have them all on.
+- **Turn off the ones that start a process**, below the list, turns them all off at once.
 - **Turning them all back on** returns to inheriting the whole list, and a new server you configure
   outside the app joins on its own.
 - **With no server configured outside the app**, the section says so.
@@ -31,9 +32,20 @@ CanvasCode does not change them: here you only choose to use them on this canvas
 
 Each row carries a tag.
 
-- **HTTP**: the server is shared and costs nothing per agent.
-- **Process**: it spawns one process per agent, around 60 MB each. With six agents on screen, that is
-  six.
+- **HTTP**: the server is remote and costs nothing per agent.
+- **One for all**: a single process serves every Claude Code agent, in every project.
+- **One per project**: one process for each project. That is the case for servers that work on the project
+  folder.
+- **One per agent**: around 60 MB for each agent. That is the case for servers that control a browser or the
+  screen.
+
+The app picks on its own. To change it, click the tag: the choice applies to that server in every project,
+from the moment you save. The **process** tag, with no menu, is a server from the repository, which Claude
+Code only starts after your approval, one per agent.
+
+A shared server does not close when you close an agent. It leaves after ten minutes without use and comes
+back on its own when someone needs it. To go back to one process per agent for everything, turn off **Share
+MCP servers** in [Settings › Agents](ajustes-agentes).
 
 CanvasCode's own MCP server, the one that gives the agent the panels, the browser and your lists,
 stays out of that count: it is a single one, inside the app, shared by every agent.

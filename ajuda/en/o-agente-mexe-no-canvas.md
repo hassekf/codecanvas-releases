@@ -1,7 +1,7 @@
 ---
 slug: o-agente-mexe-no-canvas
 titulo: The agent works the canvas
-resumo: Opening panels, showing files, playing media, writing the panel's subject and firing announcements.
+resumo: Opening and arranging panels, showing files, playing media, writing the panel's subject and firing announcements.
 area: agentes-fazem
 nivel: basico
 ---
@@ -13,6 +13,7 @@ nivel: basico
 - *"Open the Git panel next to you while you work."*
 - *"Find a video about Swift concurrency and play it."*
 - *"Put on a focus playlist, audio only."*
+- *"Put the browsers on the shelf and maximize Circe."*
 
 ## Showing a file
 
@@ -28,7 +29,22 @@ created.
 - **An agent does not open another agent.** That type is not on its list, and a request for it is
   refused. Agents are created by you, or by an agent you told to call colleagues, through another
   route ([the agent calls colleagues](o-agente-chama-colegas)).
-- It does not close or reposition the panels you opened.
+- It does not close any panel.
+
+## Arranging panels
+
+An agent does, on any panel of the canvas, what the header buttons do:
+
+- **Minimize** and **take off the shelf**. See [minimizing and the shelf](minimizar-e-a-estante).
+- **Maximize** and return to normal size.
+- **Highlight** and remove the highlight.
+- **Detach from the grid** and put back in the grid.
+- **Move to another area**. See [work areas](areas-de-trabalho).
+
+It works on any panel, not only the ones it opened, including its own. Your camera, the area you are
+looking at and the selected panel do not change. When a panel leaves the screen because of an agent
+(minimized, hidden by a maximized panel or moved to another area), a notification appears with the
+agent's name and a button to undo it.
 
 ## Playing media
 

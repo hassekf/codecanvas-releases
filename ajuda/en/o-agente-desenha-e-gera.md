@@ -82,6 +82,18 @@ The image is created in the canvas, in free space next to the panel of whoever a
 - Generating images uses your OpenAI key, the same one as voice. Without it, the agent is told the
   key is missing.
 
+## Pasting an image that already exists
+
+Not every image has to be drawn. Say where it is and the agent pastes it on the canvas, next to its
+own panel: a file in the project, a file in any folder on the computer, or a web address.
+
+- *"Take the logo in assets and put it over here."*, *"paste the screenshot you just took"*, *"bring
+  that photo from my Downloads"*, *"find a reference for this on the web and paste it here"*.
+- It can caption each image, which helps when it pastes several at once.
+- PNG, JPEG, HEIC, GIF, TIFF, BMP and WebP get in; SVG and PDF don't.
+- It costs nothing and doesn't use your key: nothing is generated.
+- The image enters the [gallery](painel-galeria) as pasted.
+
 ## The references you pasted
 
 Images you paste or drag onto the canvas become available to the agents. An agent lists those images

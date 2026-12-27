@@ -67,6 +67,19 @@ the prompt** hands over.
 
 This is not the canvas wallpaper, which has commands of its own in [appearance](aparencia).
 
+## How an image that already exists gets in
+
+Ask an agent and say where it is: a file in the project, a file in any folder on the computer, or a
+web address. It places the image in free space next to its own panel, and the image enters the
+gallery as pasted — with no prompt, because there was none.
+
+- *"Take the logo in assets and put it over here."*
+- *"Paste the screenshot you just took."*
+- *"Bring that photo from my Downloads."*
+
+PNG, JPEG, HEIC, GIF, TIFF, BMP and WebP get in. SVG and PDF don't. It costs nothing: no image is
+generated, and your OpenAI key is not used.
+
 ### The default model and quality
 
 In **Settings → Conversation**.

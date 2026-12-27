@@ -65,6 +65,19 @@ prompt** entrega.
 Isto é diferente do papel de parede do canvas, que tem comandos próprios em
 [aparência](aparencia).
 
+## Como uma imagem que já existe entra
+
+Peça a um agente e diga onde ela está: um arquivo do projeto, um arquivo em qualquer pasta do
+computador, ou um endereço da internet. Ele cola a imagem em espaço livre ao lado do painel dele, e
+ela entra na galeria como colada — sem pedido, porque não houve nenhum.
+
+- *"Pega o logo em assets e põe aqui do lado."*
+- *"Cola o print que você tirou."*
+- *"Traz essa foto do meu Downloads."*
+
+Entram PNG, JPEG, HEIC, GIF, TIFF, BMP e WebP. SVG e PDF, não. Não custa nada: nenhuma imagem é
+gerada, e a chave da OpenAI não é usada.
+
 ### O modelo e a qualidade padrão
 
 Em **Configurações → Conversa**.

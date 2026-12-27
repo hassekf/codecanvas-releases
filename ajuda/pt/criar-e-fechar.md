@@ -67,16 +67,22 @@ ficar livre. A pasta da conversa continua no disco.
 
 ## Agentes que dormem
 
-Em **Configurações → Agentes**, **Hibernar agentes inativos** vem desligado. Ligado, o agente sem
-atividade pelo tempo definido em **Dormir depois de** é encerrado, o painel fica no lugar com um botão
+Em **Configurações → Agentes**, **Hibernar agentes inativos** vem ligado. O agente sem atividade pelo tempo definido em **Dormir depois de** é encerrado, o painel fica no lugar com um botão
 **Acordar**, e a conversa é retomada de onde parou quando ele volta. O conteúdo escrito no terminal
 até ali se perde.
 
 - **Dormir depois de** vai de 5 minutos a 8 horas, e vem em 1 hora. O relógio zera a cada ferramenta
   que o agente usa, a cada prompt que você manda e sempre que você abre o painel dele.
-- **Nunca dormem**: quem está trabalhando, quem está esperando uma resposta sua, e o painel
-  selecionado no canvas que você está vendo.
+- **Nunca dormem**: quem está trabalhando, quem está esperando uma resposta sua, quem deixou um comando
+  rodando em segundo plano ou marcou hora para voltar, e o painel selecionado no canvas que você está
+  vendo.
 - **Mandar um prompt acorda o agente** e entrega a mensagem, sem passar pelo botão.
+
+## Recarregar um agente
+
+Clique com o botão direito no painel e escolha **Recarregar agente**. Ele reinicia e volta na mesma
+conversa. Use quando ligar um servidor MCP com o agente já aberto: é assim que ele passa a enxergar as
+ferramentas novas. Enquanto o agente trabalha, a opção fica indisponível.
 
 ## Quando a API derruba um agente
 

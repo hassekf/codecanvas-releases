@@ -1,7 +1,7 @@
 ---
 slug: o-agente-mexe-no-canvas
 titulo: O agente mexe no canvas
-resumo: Abrir painéis, mostrar arquivos, tocar mídia, escrever o assunto do painel e disparar anúncios.
+resumo: Abrir e arrumar painéis, mostrar arquivos, tocar mídia, escrever o assunto do painel e disparar anúncios.
 area: agentes-fazem
 nivel: basico
 ---
@@ -13,6 +13,7 @@ nivel: basico
 - *"Abre o painel do Git aqui do lado enquanto você trabalha."*
 - *"Acha um vídeo sobre concorrência em Swift e põe pra rodar."*
 - *"Bota uma playlist de foco, só o áudio."*
+- *"Guarda os navegadores na estante e maximiza o Circe."*
 
 ## Mostrar um arquivo
 
@@ -28,7 +29,22 @@ que você criou.
 - **Um agente não abre outro agente.** O tipo não aparece na lista dele, e um pedido nesse tipo é
   recusado. Quem cria agente é você, ou um agente que você mandou chamar colegas, por outro caminho
   ([o agente chama colegas](o-agente-chama-colegas)).
-- Ele não fecha nem reposiciona os painéis que você abriu.
+- Ele não fecha painel nenhum.
+
+## Arrumar os painéis
+
+Um agente faz, em qualquer painel do canvas, o que os botões do cabeçalho fazem:
+
+- **Minimizar** e **tirar da estante**. Veja [minimizar e a estante](minimizar-e-a-estante).
+- **Maximizar** e voltar ao tamanho normal.
+- **Destacar** e tirar o destaque.
+- **Soltar da grade** e devolver à grade.
+- **Mover para outra área**. Veja [áreas de trabalho](areas-de-trabalho).
+
+Vale para qualquer painel, não só para os que ele abriu, inclusive o dele. A sua câmera, a área que
+você está vendo e o painel selecionado não mudam. Quando um painel sai da tela por causa de um agente
+(minimizado, escondido por um maximizado ou levado para outra área), aparece uma notificação com o
+nome do agente e o botão para desfazer.
 
 ## Tocar mídia
 

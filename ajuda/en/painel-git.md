@@ -84,6 +84,10 @@ the footer and in the Git tab header. With no open PR, the badge takes up no spa
 The switch is **Pull request badge**, in [agent settings](ajustes-agentes). When off, no badge
 appears and the app stops asking GitHub about your PRs.
 
+**When a PR ends, the badge says so and then goes quiet.** Merged or closed without merging, it shows
+up for a day — and leaves sooner if you click it and say you have seen it. That is what keeps
+finished work from staying pinned to the header of an agent who has moved on.
+
 ## What the Issues and PRs tabs require
 
 They talk to GitHub through `gh`, its command line tool, using the login already set up there. When

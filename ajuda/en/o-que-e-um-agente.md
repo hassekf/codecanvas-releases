@@ -40,6 +40,16 @@ the CLI goes back to asking before each tool, the agent stays in the waiting sta
 is answered, and you are notified. The permission mode menu only appears with it turned off. See
 [project settings](ajustes-projeto).
 
+## Model
+
+In the canvas settings, the **Model** menu has one row for each CLI turned on in the app that accepts the choice:
+Claude Code, Codex, Grok and Cursor.
+
+- **The account's default**: the app picks nothing, and the model configured in the CLI itself applies.
+- **A model from the list**: the next agents of that CLI in this project start on it.
+- **A model that no longer exists** is not used: a warning shows next to it, and the agent starts on the
+  account's default.
+
 ## Its own browser
 
 An agent can open a browser on the canvas, and that panel belongs to it: no other agent navigates,

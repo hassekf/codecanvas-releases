@@ -48,6 +48,34 @@ cannot, with the system voice; with neither, it does not speak.
 With all three off, the card reads "silence" and everything that would be spoken becomes an on-screen
 notification. Dictation keeps working: it is transcription, not speech.
 
+## Your voice
+
+A separate card, right below the three switches. It uses the voice you cloned in
+[Voicebox](https://voicebox.sh), a free app that runs on your machine, and talks to its local server.
+Once chosen, it comes **before** the natural voice in the cascade.
+
+- **Listen** plays a sample sentence. Use it before turning the switch on: this is where you find out
+  how long it takes on your machine.
+- **Look again** reloads the list of voices. Just cloned a new one in Voicebox? Click here.
+- **Engine** picks which Voicebox synthesizer speaks. It changes the timbre and the wait: one is
+  fast and blurs the voice, another is faithful and slower. Left blank, the Voicebox default wins.
+- **Address** is where Voicebox answers. Only change it if you run its server outside the app.
+- **Clear prepared** deletes the announcements already synthesized for this voice.
+
+The switch only turns on after you pick a voice from the list. If Voicebox is closed, the card says so
+and announcements keep coming through the other voices.
+
+This voice is slower than the others: one to nine seconds per announcement, depending on the synthesis
+engine you picked inside Voicebox.
+
+### Prepare announcements ahead of time
+
+When on, the app synthesizes in the background the announcements it already knows it will say, while
+the agent is still working. The "an agent has finished" announcement then plays with no wait at all.
+
+What it cannot prepare is what cannot be guessed: when Nina reads out what the agent replied, that
+sentence is synthesized on the spot.
+
 ## The spoken alerts
 
 In Settings → Voice. These apply to alerts and to the command mode confirmation, not to Nina.

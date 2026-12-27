@@ -13,7 +13,7 @@ nivel: basico
 - **Arrasto com o botão direito sobre uma área vazia**: desloca a câmera. Sobre um painel, o botão
   direito abre o menu daquele painel.
 
-A gaveta de arquivos, o navegador de design, a barra de frentes e a
+A gaveta de arquivos, o navegador de design, a barra de trabalhos e a
 [estante](minimizar-e-a-estante) consomem a rolagem como se fossem painéis: sobre eles, a roda rola
 a lista.
 
@@ -36,6 +36,27 @@ Nos gestos, o ponto que está sob o cursor fica parado. O zoom vai de 15% a 300%
 - **Clique na porcentagem**, entre o − e o +: põe o zoom em 100% e desfaz o deslocamento. A grade se
   aperta para não cobrir os painéis soltos, e as imagens do canvas saem de baixo do que as escondia.
 - **Clique da roda do mouse**: faz o mesmo. Os botões laterais do mouse não.
+
+## O tamanho do que está dentro dos painéis
+
+O zoom acima é a câmera. O conteúdo dos painéis tem controle próprio, e são teclas diferentes:
+
+- **⌘+ e ⌘−**: aumentam e diminuem o conteúdo dos painéis. **⌘0** volta ao tamanho de fábrica.
+- **⇧⌘+ e ⇧⌘−**: aumentam e diminuem a moldura do app (a barra, a gaveta, os diálogos), sem tocar no
+  conteúdo dos painéis. **⇧⌘0** volta ao padrão.
+
+O ⌘+ vale para o app inteiro, não só para o painel selecionado. Nos agentes, nos terminais e nas
+listas ele é o tamanho da letra; no navegador é o zoom da página, com imagem e layout junto.
+
+Em **Configurações → Interface → Tamanho do conteúdo dos painéis** ficam o interruptor que devolve
+tudo ao tamanho de fábrica, o tamanho em si, e a lista de quais painéis obedecem. Desmarcar um painel
+ali o deixa sempre no tamanho de fábrica.
+
+Os módulos nunca acompanham. Se a letra de um está pequena, peça ao agente que escreveu o módulo que
+a aumente. A mídia, a webcam, o avatar e o design também não acompanham: não têm texto para crescer.
+
+Quando um navegador está fora de 100%, a porcentagem aparece na barra dele. Clicar ali devolve o
+conteúdo de todos os painéis ao tamanho de fábrica, como o ⌘0.
 
 ## O que deixa de ser desenhado à distância
 

@@ -43,6 +43,10 @@ chosen style applies to every theme; the chosen scene applies only to the theme 
 
 The video pauses on its own when the window is hidden behind another app or minimized.
 
+It also stops on its current frame **while any agent is working**, and resumes when they are all done.
+The same goes for a video or GIF of your own. To keep the background moving, turn off **Pause the
+background while agents work** in **Settings → Interface**.
+
 ## The veil
 
 The **Veil darkness** control decides how much the background is toned down so the panel text

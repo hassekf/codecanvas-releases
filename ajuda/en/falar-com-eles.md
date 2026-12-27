@@ -79,10 +79,10 @@ It merges nothing: it sends the message to the agent inside that copy of the pro
 
 In **Settings → Interface**, in the **Workstreams sidebar** section:
 
-- **How to hand off a finished workstream**: what the message asks for. **Infer from each
+- **How to hand off finished work**: what the message asks for. **Infer from each
   destination** is the default and looks at how work usually lands on that branch; **Direct merge**,
   **Pull request** and **Just notify** apply to every destination in every project. The choice made
-  in the sidebar's own menu overrides it, and only for that destination.
+  in the workstream's detail overrides it, and only for that destination.
 - **Edit the message**: the text sent to the agent. It has three tokens, which become the branch
   name, the destination and the verb of the chosen mode. Without the verb token, the message doesn't
   say what to do.

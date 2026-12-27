@@ -44,6 +44,26 @@ Um shell do sistema rodando na pasta do projeto deste canvas, sem agente nenhum 
 - **Fonte e tamanho de partida**: Configurações → Terminal. Só fontes monoespaçadas são oferecidas,
   e a escolha vale para todos os terminais e agentes do app, inclusive os fora de vista.
 
+## A cor
+
+Em **Configurações → Terminal**, e vale para todos os terminais e agentes do app.
+
+- **Cor do console**: de que lado vive o retângulo onde o programa escreve. **Seguir o tema** é o
+  padrão, e deixa o console claro no tema Marfim e escuro nos outros. **Escuro** e **Claro** valem em
+  qualquer tema, para quem quer o contrário — um terminal noturno num app claro, ou um terminal de
+  papel num app escuro.
+- **Cor de fundo do console**: a sua cor, no lugar do papel e do carvão. O texto se ajusta sozinho ao
+  que você escolher: claro sobre fundo escuro, escuro sobre fundo claro. **Padrão** devolve a cor do
+  lado em vigor.
+- **O terminal de vidro** — aquele em que o papel de parede aparece através do texto — acontece
+  quando o console está escuro dentro de um tema escuro, e sem cor de fundo própria. Em qualquer
+  outra combinação o fundo é pintado, porque texto translúcido sobre um papel de parede claro não
+  se lê.
+
+Trocar de lado troca junto as cores que os programas usam para escrever, então o console claro
+continua legível: o amarelo do aviso e o branco do destaque não somem no papel. Abaixo do seletor há
+uma amostra com as cores que vão valer de verdade.
+
 ## Comandos que não terminam
 
 Um agente que roda um servidor de desenvolvimento, um observador de arquivos ou qualquer comando que

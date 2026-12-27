@@ -76,15 +76,15 @@ terminal visível, onde você vê o log e pode interrompê-los. A classificaçã
 
 ## Mandar entregar o trabalho
 
-Com os agentes isolados em worktrees, a barra de frentes traz um botão de entrega por frente. Ele não
+Com os agentes isolados em worktrees, a barra de trabalhos traz um botão de entrega por trabalho. Ele não
 integra nada: manda o recado ao agente que está dentro daquela cópia do projeto.
 
-Em **Configurações → Interface**, na seção **Barra de frentes**:
+Em **Configurações → Interface**, na seção **Barra de trabalhos**:
 
-- **Como entregar uma frente pronta**: o que o recado pede. **Deduzir de cada destino** é o padrão e
+- **Como entregar um trabalho pronto**: o que o recado pede. **Deduzir de cada destino** é o padrão e
   olha como o trabalho costuma entrar naquele branch; **Merge direto**, **Pull request** e **Só
-  avisar** valem para todos os destinos de todos os projetos. A escolha feita no menu da própria
-  barra manda por cima, e só naquele destino.
+  avisar** valem para todos os destinos de todos os projetos. A escolha feita no detalhe do
+  trabalho manda por cima, e só naquele destino.
 - **Editar o recado**: o texto enviado ao agente. Ele tem três marcadores, que viram o nome da
   branch, o destino e o verbo do modo escolhido. Sem o marcador do verbo, o recado não diz o que
   fazer.

@@ -58,9 +58,10 @@ Removing deletes the file from disk with no way back. To stop using a skill here
 
 ## What each server costs
 
-- **HTTP**: the server is shared and costs no process per agent.
-- **Process**: it spawns one process per agent, around 60 MB each. With six agents on screen, that is
-  six processes of that server.
+- **HTTP**: the server is remote and starts no process.
+- **Process**: it runs on your machine, at around 60 MB. In Claude Code a single one serves every agent,
+  except those that control a browser or the screen, which start one per agent. See
+  [Settings · MCP](ajustes-mcp).
 
 CanvasCode's own MCP server stays out of that count: it is a single one, inside the app, shared by
 every agent.

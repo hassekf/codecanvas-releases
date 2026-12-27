@@ -1,7 +1,7 @@
 ---
 slug: o-agente-mexe-no-canvas
 titulo: El agente trabaja el lienzo
-resumo: Abrir paneles, mostrar archivos, reproducir contenido, escribir el asunto del panel y disparar anuncios.
+resumo: Abrir y ordenar paneles, mostrar archivos, reproducir contenido, escribir el asunto del panel y disparar anuncios.
 area: agentes-fazem
 nivel: basico
 ---
@@ -13,6 +13,7 @@ nivel: basico
 - *"Abre el panel de Git al lado mientras trabajas."*
 - *"Busca un vídeo sobre concurrencia en Swift y ponlo a rodar."*
 - *"Pon una lista de concentración, solo el audio."*
+- *"Guarda los navegadores en el estante y maximiza a Circe."*
 
 ## Mostrar un archivo
 
@@ -28,7 +29,22 @@ módulos que creaste.
 - **Un agente no abre otro agente.** Ese tipo no aparece en su lista, y una petición de ese tipo se
   rechaza. Los agentes los creas tú, o un agente al que mandaste llamar colegas, por otra vía
   ([el agente llama colegas](o-agente-chama-colegas)).
-- No cierra ni recoloca los paneles que abriste tú.
+- No cierra ningún panel.
+
+## Ordenar los paneles
+
+Un agente hace, en cualquier panel del canvas, lo que hacen los botones de la cabecera:
+
+- **Minimizar** y **sacar del estante**. Ver [minimizar y el estante](minimizar-e-a-estante).
+- **Maximizar** y volver al tamaño normal.
+- **Destacar** y quitar el destaque.
+- **Soltar de la cuadrícula** y devolver a la cuadrícula.
+- **Mover a otra área**. Ver [áreas de trabajo](areas-de-trabalho).
+
+Vale para cualquier panel, no solo para los que abrió, incluido el suyo. Tu cámara, el área que estás
+viendo y el panel seleccionado no cambian. Cuando un panel sale de la pantalla por culpa de un agente
+(minimizado, oculto por un maximizado o llevado a otra área), aparece una notificación con el nombre
+del agente y el botón para deshacerlo.
 
 ## Reproducir contenido
 

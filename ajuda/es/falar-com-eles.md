@@ -74,15 +74,15 @@ equivoca a veces.
 
 ## Mandar entregar el trabajo
 
-Con los agentes aislados en worktrees, la barra de frentes trae un botón de entrega por frente. No
+Con los agentes aislados en worktrees, la barra de trabajos trae un botón de entrega por trabajo. No
 integra nada: le manda el recado al agente que está dentro de esa copia del proyecto.
 
-En **Ajustes → Interfaz**, en la sección **Barra de frentes**:
+En **Ajustes → Interfaz**, en la sección **Barra de trabajos**:
 
-- **Cómo entregar un frente terminado**: qué pide el recado. **Deducir de cada destino** es el valor
+- **Cómo entregar un trabajo listo**: qué pide el recado. **Deducir de cada destino** es el valor
   por defecto y mira cómo suele entrar el trabajo en esa rama; **Merge directo**, **Pull request** y
-  **Solo avisar** valen para todos los destinos de todos los proyectos. La elección hecha en el menú
-  de la propia barra manda por encima, y solo en ese destino.
+  **Solo avisar** valen para todos los destinos de todos los proyectos. La elección hecha en el detalle
+  del trabajo manda por encima, y solo en ese destino.
 - **Editar el mensaje**: el texto enviado al agente. Tiene tres marcadores, que se vuelven el nombre
   de la rama, el destino y el verbo del modo elegido. Sin el marcador del verbo, el recado no dice
   qué hacer.

@@ -22,9 +22,9 @@ cámara, y la elección de agrupar o no sus agentes en pestañas.
 - **Menú del botón derecho de la pestaña → Renombrar…**: lo mismo.
 - **Por voz**: *"crea un área para el front"*.
 
-La barra de pestañas aparece incluso con una sola área. Desaparece cuando la barra de frentes está
+La barra de pestañas aparece incluso con una sola área. Desaparece cuando la barra de trabajos está
 anclada y la opción **Ocultar las pestañas de área cuando esté anclada** está activada, en
-**Ajustes → Interfaz**; allí la propia barra de frentes lista las áreas y cambia entre ellas.
+**Ajustes → Interfaz**; allí la propia barra de trabajos lista las áreas y cambia entre ellas.
 
 ## Cambiar de área
 
@@ -76,7 +76,7 @@ siguen trabajando fuera de la vista. **Separar los agentes en paneles** lo desha
 - **⌘K** encuentra paneles de todas las áreas. Ver [búsqueda y comandos](busca-e-comandos).
 - **La lista de agentes** y las preguntas del tipo *"¿quién está trabajando?"* responden por todo el
   proyecto.
-- **La barra de frentes** (**⌘⇧F**) muestra las áreas como secciones. Ver
+- **La barra de trabajos** (**⌘⇧F**) separa los trabajos por área, si quieres. Ver
   [worktrees y aislamiento](worktrees-e-isolamento).
 - **El estante** muestra un área a la vez, elegida en el selector de su parte superior. Ver
   [minimizar y el estante](minimizar-e-a-estante).

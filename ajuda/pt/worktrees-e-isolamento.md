@@ -1,7 +1,7 @@
 ---
 slug: worktrees-e-isolamento
 titulo: Cada agente na sua cópia
-resumo: O isolamento por worktree, o texto que instrui os agentes, a barra de frentes e a entrega de uma frente pronta.
+resumo: O isolamento por worktree, o texto que instrui os agentes, a barra de trabalhos e a entrega do que ficou pronto.
 area: agentes
 nivel: avancado
 ---
@@ -37,64 +37,117 @@ worktree**:
 - **Instruções próprias deste projeto**: aparece com o isolamento ligado e substitui o texto global
   só neste canvas.
 
-## A barra de frentes
+## A barra de trabalhos
 
 `⌘⇧F` abre e fecha a barra da esquerda. A tecla se troca em Configurações → Atalhos.
 
-Cada seção é uma área de trabalho, inclusive as que não estão à vista, e dentro dela vem uma linha
-por agente.
+- **No topo da lista** fica o que precisa de você: uma pergunta do agente, uma permissão, uma PR pronta
+  ou um problema que ele não resolveu. O botão de cada cartão é o próximo passo.
+- **Abaixo do fio** fica o que anda sozinho, com uma palavra sobre o momento: *trabalhando*, *espera os
+  testes*, *checagens 5 de 8*, *espera o time*.
+- **Espera os testes**, **espera o build** e parecidos: o agente encerrou o turno, mas deixou algo
+  rodando e volta quando acabar. Enquanto isso o trabalho dele não é mergeado. Só o Claude Code informa
+  o que ficou rodando.
+- **Clicar num trabalho** abre o detalhe dele.
+- **O botão ao lado dos três pontos** alterna entre uma lista só e um bloco por área de trabalho.
+- **O menu dos três pontos** encaixa a barra na lateral, relê o repositório do zero e limpa as pastas
+  dos trabalhos já entregues.
+- **O menu de contexto de um trabalho** leva até o agente ou chama um, copia o nome da branch e o
+  caminho da worktree, e abre a pasta no Finder.
 
-- **A linha de uma frente** traz o nome do agente, as linhas somadas e removidas, a branch, o estágio
-  e quantos commits do destino ela ainda não viu. Clicar leva a câmera até o agente.
-- **A etiqueta "só branch"** marca o trabalho que existe como branch e já não tem diretório.
-- **Os agentes sem frente também aparecem**, com o estado atual: quem só leu código não tem branch
-  nem worktree.
-- **A linha do topo** é a base do canvas, com quantos arquivos estão fora de commit ali.
-- **O olho do cabeçalho** mostra e esconde o assunto anotado por cada agente.
-- **O botão ao lado dele** alterna entre a barra flutuante e a barra encaixada na lateral, com o
-  canvas ao lado. Ela nasce flutuante.
-- **Os arquivos disputados** ficam no pé da lista: os que mais de uma frente está tocando agora,
-  commitados ou não.
-- **O rodapé** conta quantas frentes estão prontas para integrar e quantas estão em revisão, e o
-  botão ao lado relê o repositório do zero, sem aproveitar o que a barra já sabia.
-- **Um repositório grande não é lido inteiro.** As branches com worktree entram sempre, e do resto
-  entram as mais recentes. A barra diz quantas ficaram de fora.
-- **O menu de contexto de uma linha** leva até o agente, ou chama um agente para uma worktree sem
-  dono, e copia o caminho da worktree, o nome da branch, ou abre a pasta no Finder.
+No fim da lista, recolhidos: **Mesmo arquivo em dois trabalhos**, **Suas PRs sem agente**, **Parados** e
+**Entregues hoje**. Num repositório grande entram as branches com worktree e as mais recentes; a barra
+diz quantas ficaram de fora.
+
+## O que o detalhe mostra
+
+- **O que foi conferido**, item por item: o agente, as checagens, a revisão, os comentários e os
+  conflitos, com o tempo desde a última consulta ao GitHub.
+- **Mergear**: só aparece quando todos os itens estão certos. Uma checagem opcional que falhou aparece na
+  lista e não impede. No clique, o app consulta o GitHub de novo; se entrou outro commit, ele não mergeia
+  e pede que você confira.
+- **Ver o que mudou** abre a revisão dos arquivos, e **Abrir a PR** abre a página dela no canvas.
+
+## PRs sem agente
+
+**Suas PRs sem agente** lista as PRs que você abriu neste projeto e em que ninguém está trabalhando,
+mesmo que a branch não exista neste computador.
+
+**Chamar agente** abre um agente responsável por aquela PR. Ele lê em que pé ela está, segue com o que
+falta e pergunta quando a decisão é sua. A seta ao lado entrega a
+PR a um agente que já está aberto.
+
+Ao abrir uma PR na barra, o começo da descrição aparece abaixo do título. **Ler a descrição** mostra o
+texto inteiro.
+
 
 ## O que a barra lista
 
-Em **Configurações → Interface → Barra de frentes**.
+Em **Configurações → Interface → Barra de trabalhos**.
 
-- **Mostrar branches sem worktree**, ligado: também aparecem as branches cujo diretório de trabalho
-  já foi removido. Desligado, uma branch nesse estado fica invisível.
-- **Mostrar as já integradas**, desligado: as frentes que já estão inteiras na base saem da lista.
+- **Separar por área de trabalho**: o mesmo que o botão no alto da barra.
+- **Mostrar as minhas PRs sem agente**, ligado.
+- **Mostrar branches sem worktree**, ligado: em Parados, aparecem também as branches cuja pasta já foi
+  removida.
+- **Mostrar todos os entregues**, desligado: só ficam na lista os de hoje.
 - **Esconder as abas de área quando ela estiver encaixada**, desligado: as abas do topo somem e a
-  barra passa a trocar de área, renomear e criar. Só funciona com a barra encaixada, e fica
-  indisponível enquanto ela estiver flutuando.
+  barra passa a trocar de área, renomear e criar. Só vale com a barra encaixada e separada por área.
 - **Agrupar os agentes em abas**: numa área com mais de um agente, eles dividem um painel com abas no
   alto. O menu de contexto de cada área decide por conta própria.
 
-## Entregar uma frente
+## Entregar um trabalho sem PR
 
-O botão de entrega aparece na linha das frentes prontas, publicadas ou em revisão, e nas outras só
-quando o cursor passa por cima.
+Quando o agente terminou e ainda não há PR, o cartão diz *Terminou, falta entregar*.
 
 - **O botão não integra nada**: ele manda um recado ao agente que está dentro daquela worktree.
-- **O rótulo diz o destino** apurado no histórico da própria branch: mergear naquele branch, abrir
-  pull request para ele, ou apenas avisar que terminou.
-- **O menu do botão** troca o modo. A escolha vale para aquele destino e fica gravada.
-- **Retomar**, nas frentes paradas ou vazias sem ninguém dentro: abre um agente novo e o manda entrar
-  naquela worktree. O botão não aparece quando a frente já tem agente.
+- **O detalhe** diz o destino e deixa trocar o modo: merge, pull request ou só avisar. A escolha vale
+  para aquele destino e fica gravada.
 
 Em **Configurações → Interface**:
 
-- **Como entregar uma frente pronta**: escolhe o modo padrão de todos os destinos de todos os
-  projetos. Deduzir de cada destino olha como o trabalho entrou naquele branch antes e sugere o
-  mesmo. A escolha feita no menu da barra manda por cima, e só naquele destino.
+- **Como entregar um trabalho pronto**: o modo padrão de todos os destinos de todos os projetos. Deduzir
+  de cada destino olha como o trabalho entrou naquele branch antes e sugere o mesmo.
 - **Editar o recado…**: reescreve o texto que o botão envia. Os três marcadores viram o nome da
   branch, o destino e o verbo do modo escolhido, e sem o marcador da ação o recado não diz o que
   fazer.
+
+## Limpar o que já acabou
+
+A pasta de um trabalho entregue continua no disco. **Limpar a pasta e a branch…**, no menu de contexto,
+apaga as duas e antes diz o que se perde. O menu dos três pontos limpa de uma vez as que não perdem nada.
+
+O canvas nunca força: um trabalho com arquivo fora de commit ou que não chegou à base não é apagado, e o
+motivo aparece na tela.
+
+## A limpeza de tempos em tempos
+
+Em **Configurações → Agentes → Limpar worktrees paradas**, ligado por padrão, perguntando antes. O app
+procura em todos os projetos as worktrees que os agentes deixaram para trás, e só mostra a lista quando
+há o que limpar.
+
+- **Frequência**: todo dia, a cada 3, 7, 14 ou 30 dias. Vem em 7, e a primeira busca acontece logo
+  depois de ligar.
+- **Como limpar**: **Perguntar antes** mostra a lista e só limpa o que você confirmar. **Sem
+  perguntar, só as seguras** limpa sozinho as seguras e avisa quantas saíram.
+- **Análise manual → Procurar agora**: procura na hora e mostra a lista, mesmo com a limpeza desligada.
+
+Nunca entram na lista a worktree principal, as travadas, as que você criou à mão (só as de branch
+`agente/…` entram), as que têm painel de agente aberto em qualquer projeto e as que alguém mexeu nas
+últimas 24 horas.
+
+Na lista:
+
+- **Seguras** vêm marcadas: não há arquivo fora de commit, e os commits estão em outra branch, num
+  remoto ou numa tag.
+- **Com trabalho não integrado** vêm desmarcadas, cada uma dizendo o que tem: os commits que só
+  existem ali, o último deles, os arquivos fora de commit e o assunto do agente. Antes de apagar uma
+  delas, o app guarda uma cópia de tudo no próprio repositório, em `refs/codecanvas/guardadas/`. Para
+  trazer de volta: `git branch recuperada <cópia>`.
+- **O tamanho** de cada uma aparece à direita, somando a pasta de compilação do Xcode dela, e o pé
+  da lista diz quanto o que está marcado libera.
+- **Limpar** apaga a pasta, a branch e a pasta de compilação do Xcode daquela worktree, quando há
+  uma. O que o git recusar fica como está, e o motivo aparece no fim.
+- **Configurar a limpeza**, no pé da lista, abre este ajuste.
 
 ## Quando vários terminam ao mesmo tempo
 

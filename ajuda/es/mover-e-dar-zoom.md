@@ -13,7 +13,7 @@ nivel: basico
 - **Arrastre con el botón derecho sobre un área vacía**: mueve la cámara. Sobre un panel, el botón
   derecho abre el menú de ese panel.
 
-El cajón de archivos, el navegador de diseño, la barra de frentes y el
+El cajón de archivos, el navegador de diseño, la barra de trabajos y el
 [estante](minimizar-e-a-estante) consumen el desplazamiento como si fueran paneles: sobre ellos, la
 rueda desplaza la lista.
 
@@ -38,6 +38,29 @@ En los gestos, el punto bajo el cursor se queda quieto. El zoom va del 15% al 30
   cuadrícula se aprieta para no tapar los paneles sueltos, y las imágenes del lienzo salen de debajo
   de lo que las escondía.
 - **Clic de la rueda del ratón**: hace lo mismo. Los botones laterales del ratón no.
+
+## El tamaño de lo que está dentro de los paneles
+
+El zoom de arriba es la cámara. El contenido de los paneles tiene su propio control, con otras
+teclas:
+
+- **⌘+ y ⌘−**: aumentan y reducen el contenido de los paneles. **⌘0** vuelve al tamaño de fábrica.
+- **⇧⌘+ y ⇧⌘−**: aumentan y reducen el marco de la app (la barra, el cajón, los diálogos) sin tocar
+  el contenido de los paneles. **⇧⌘0** vuelve al valor predeterminado.
+
+⌘+ vale para toda la app, no solo para el panel seleccionado. En los agentes, las terminales y las
+listas es el tamaño de la letra; en el navegador es el zoom de la página, con imagen y maquetación
+incluidas.
+
+En **Configuración → Interfaz → Tamaño del contenido de los paneles** están el interruptor que
+devuelve todo al tamaño de fábrica, el tamaño en sí, y la lista de qué paneles lo siguen. Desmarcar
+un panel ahí lo deja siempre en el tamaño de fábrica.
+
+Los módulos nunca lo siguen. Si la letra de uno es pequeña, pídele al agente que escribió el módulo
+que la aumente. Los medios, la cámara, el avatar y el diseño tampoco: no tienen texto que crecer.
+
+Cuando un navegador está fuera del 100%, el porcentaje aparece en su barra. Al hacer clic ahí, el
+contenido de todos los paneles vuelve al tamaño de fábrica, igual que con ⌘0.
 
 ## Lo que deja de dibujarse a distancia
 

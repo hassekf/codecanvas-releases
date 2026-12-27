@@ -26,6 +26,15 @@ nivel: basico
 3. [Choosing the project](escolher-o-projeto).
 4. [The first agent](primeiro-agente).
 
+## Help inside the app
+
+`⌘K` and **help** opens this manual in a canvas panel, in the language the app is set to. It is the
+same help you read on the site, and there is one per canvas: asking again brings the open one to the
+front.
+
+Because it comes from the site, the text is always current, even on an app version installed months
+ago. With no internet, the panel says it could not load.
+
 ## The keys
 
 | Key | What it does |

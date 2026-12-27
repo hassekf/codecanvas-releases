@@ -40,6 +40,17 @@ Desactivado, la CLI vuelve a pedir permiso antes de cada herramienta, el agente 
 espera mientras la petición no se responda, y la app te avisa. El menú de modo de permiso solo
 aparece con el interruptor desactivado. Ver [ajustes del proyecto](ajustes-projeto).
 
+## Modelo
+
+En los ajustes del lienzo, el menú **Modelo** tiene una fila para cada CLI activada en la app que acepta la
+elección: Claude Code, Codex, Grok y Cursor.
+
+- **El predeterminado de la cuenta**: la app no elige nada, y vale el modelo configurado en la propia
+  CLI.
+- **Un modelo de la lista**: los próximos agentes de esa CLI en este proyecto nacen con él.
+- **Un modelo que dejó de existir** no se usa: aparece un aviso al lado, y el agente nace con el
+  predeterminado de la cuenta.
+
 ## Su propio navegador
 
 Un agente puede abrir un navegador en el lienzo, y ese panel es suyo: ningún otro agente navega, hace

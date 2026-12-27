@@ -68,6 +68,19 @@ entrega **Copiar el prompt**.
 Esto no es el fondo de pantalla del lienzo, que tiene comandos propios en
 [apariencia](aparencia).
 
+## Cómo entra una imagen que ya existe
+
+Pídesela a un agente y dile dónde está: un archivo del proyecto, un archivo en cualquier carpeta del
+ordenador, o una dirección de internet. Él pega la imagen en espacio libre al lado de su panel, y
+ella entra en la galería como pegada — sin prompt, porque no lo hubo.
+
+- *"Coge el logo de assets y ponlo aquí al lado."*
+- *"Pega la captura que acabas de hacer."*
+- *"Trae esa foto de mis Descargas."*
+
+Entran PNG, JPEG, HEIC, GIF, TIFF, BMP y WebP. SVG y PDF, no. No cuesta nada: no se genera ninguna
+imagen, y no se usa tu clave de OpenAI.
+
 ### El modelo y la calidad predeterminados
 
 En **Configuración → Conversación**.

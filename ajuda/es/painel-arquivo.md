@@ -28,6 +28,14 @@ Un archivo ya abierto no genera un segundo panel: el que existe se trae al frent
 - **Clic derecho**: **Abrir para leer**, **Copiar ruta**, **Copiar ruta relativa**, **Enviar a…** (a
   un agente de este lienzo, sin pasar por el portapapeles) y **Mostrar en Finder**.
 
+El cajón ocupa el lado izquierdo y el lienzo se ajusta a su lado — nada queda encima del árbol.
+Hacer clic en cualquier lugar fuera de él lo cierra, y el clic igual hace lo que iba a hacer.
+
+- **El pin de arriba** lo fija: fijado, no se cierra al hacer clic fuera y vuelve abierto la próxima
+  vez que el app arranque. La elección vale para todos los proyectos.
+- **El puntito en el botón de la carpeta**, en el pie, aparece mientras haya un archivo adjunto —
+  incluso con el cajón cerrado.
+
 ## Qué muestra el panel
 
 - **Markdown** viene renderizado. El botón de la cabecera alterna entre el fuente y el texto

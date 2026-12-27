@@ -25,8 +25,10 @@ com painel, terminal e nome próprios, e cada um pode ser de um programa de agen
 - **Quem abriu recebe o resultado** de cada um ao terminar, inclusive quando a tarefa dá errado.
 - **Quem abriu é acordado uma vez**, quando todos os agentes daquele pedido responderem.
 - **Quem abriu pode dispensar** os agentes que trouxe. O painel some e a memória fica guardada.
-- **Ninguém manda em agente que não trouxe.** Um agente pode ler o que outro recebeu, o que já fez e
-  o que disse por último, mas só conversa com quem o trouxe ou com quem ele trouxe.
+- **Ninguém manda em agente que não trouxe**, a menos que você ligue **Conversa livre entre
+  agentes** em Configurações → Agentes. Desligada, um agente pode ler o que outro recebeu, o que já
+  fez e o que disse por último, mas só conversa com quem o trouxe ou com quem ele trouxe. Ligada,
+  qualquer agente do projeto conversa com qualquer outro.
 
 ## Os painéis de subagente
 

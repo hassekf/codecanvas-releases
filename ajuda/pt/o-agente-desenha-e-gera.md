@@ -79,6 +79,19 @@ A imagem nasce no canvas, em espaço livre ao lado do painel de quem pediu.
 - Gerar imagem usa a sua chave da OpenAI, a mesma da voz. Sem ela, o agente recebe o aviso de que a
   chave falta.
 
+## Colar uma imagem que já existe
+
+Nem toda imagem precisa ser desenhada. Diga onde ela está e o agente a cola no canvas, ao lado do
+painel dele: um arquivo do projeto, um arquivo em qualquer pasta do computador, ou um endereço da
+internet.
+
+- *"Pega o logo em assets e põe aqui do lado."*, *"cola o print que você tirou"*, *"traz essa foto do
+  meu Downloads"*, *"acha uma referência disso na web e cola aqui"*.
+- Ele pode dar uma legenda a cada imagem, o que ajuda quando cola várias de uma vez.
+- Entram PNG, JPEG, HEIC, GIF, TIFF, BMP e WebP; SVG e PDF, não.
+- Não custa nada, e não usa a sua chave: nada é gerado.
+- A imagem entra na [galeria](painel-galeria) como colada.
+
 ## As referências que você colou
 
 As imagens que você cola ou arrasta para o canvas ficam disponíveis para os agentes. Um agente lista

@@ -17,6 +17,8 @@ fica onde você a deixou, em qualquer um dos dois modos da mesa.
   está guardada. Veja [a galeria](painel-galeria).
 - **Um agente**, ao gerar uma imagem que você pediu: ela nasce em espaço livre perto do painel dele.
   Veja [o agente desenha e gera](o-agente-desenha-e-gera).
+- **Um agente**, ao colar uma imagem que já existe: um arquivo do projeto, um arquivo de qualquer
+  pasta do computador, ou um endereço da internet. Basta dizer onde ela está.
 
 O arquivo é copiado para dentro do app. A imagem não aponta para a pasta de origem, e não é gravada
 dentro da pasta do projeto: apagar o original depois não apaga a imagem do canvas.

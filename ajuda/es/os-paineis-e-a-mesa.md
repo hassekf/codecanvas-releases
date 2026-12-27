@@ -31,6 +31,9 @@ Arrastrar por la cabecera mueve el panel. Hacer clic en ella trae el panel al fr
   la derecha. No aparece en un panel suelto. Por voz, *"foco en Perseu"* y *"quita el foco"* hacen
   lo mismo.
 - **Minimizar**: guarda el panel en el [estante](minimizar-e-a-estante), con el contenido vivo.
+- **Pantalla completa**: pone un panel solo en la pantalla, ocupándola entera. Los demás salen de
+  vista y vuelven cuando restauras. Por voz, *"maximiza a Perseu"* y *"restaura"*. No es lo mismo
+  que destacar: ahí los demás siguen visibles en la columna de al lado.
 - **Cerrar**: saca el panel del lienzo. Un agente cerrado se despide, no se borra: ver
   [crear y cerrar](criar-e-fechar).
 

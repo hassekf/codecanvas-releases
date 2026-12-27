@@ -34,17 +34,25 @@ An agent creates other agents in the canvas, one panel per agent, each with its 
 
 - **Read an agent**: the task it received, what it has done, and what it said last. Any agent in the
   project can read any other.
-- **List the project's agents**: those on screen and those that were dismissed, with each one's last
-  mission.
+- **List the project's agents**: the open ones (on screen or on the shelf, with each one's area) and
+  the closed ones, with each one's last mission.
 
 ## Talking to colleagues
 
-A message only reaches someone with a link: whoever the agent brought in, and whoever brought it in.
+By default, a message only reaches someone with a link: whoever the agent brought in, and whoever
+brought it in. With **Open conversation between agents** turned on in Settings → Agents, it reaches
+any agent in the project, in any area. See [agent settings](ajustes-agentes).
 
 - **That is how results come back.** An agent that received a task from another answers this way when
   it finishes, including when it went wrong.
 - The message carries a short summary and the paths of the files produced, not their contents.
-- No agent sends a task to someone it did not bring in.
+- **The sender says whether it wants a reply.** When what you asked for depends on something coming
+  back from the other agent, it asks for a reply, and the other one replies once. When it is only a
+  notice, the other one does not reply, not even to say thanks. A reply never asks for another reply.
+- **A minimized agent receives** like any other, and starts working without leaving the shelf.
+- **A closed agent does not receive.** When you ask to talk to it, the agent brings it back on screen,
+  with its whole conversation, and the message goes out once it is ready.
+- With open conversation turned off, no agent sends a task to someone it did not bring in.
 
 ## Dismissing
 

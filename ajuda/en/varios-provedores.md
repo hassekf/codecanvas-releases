@@ -1,13 +1,13 @@
 ---
 slug: varios-provedores
 titulo: Several agent CLIs
-resumo: Claude Code, Codex, Grok and opencode on the same canvas: how to enable them, what works the same in all of them and what belongs to one only.
+resumo: Claude Code, Codex, Grok, opencode, Cursor and omp on the same canvas: how to enable them, what works the same in all of them and what belongs to one only.
 area: agentes
 nivel: basico
 ---
 
-In **Settings → Providers**, **Agent CLIs** has one row per CLI: Claude Code, Codex, Grok and
-opencode.
+In **Settings → Providers**, **Agent CLIs** has one row per CLI: Claude Code, Codex, Grok, opencode,
+Cursor and omp (oh-my-pi).
 
 - **The row's state**: **installed**, with the executable's name next to it, or **not found in
   PATH**. The app looks for each one in your shell's `PATH`.
@@ -16,6 +16,9 @@ opencode.
 - **The install command**: appears on the row of whatever was not found, with a button that copies
   it. The app does not install or update third-party CLIs. The exception is Claude Code, which an
   agent panel offers to install in one click when it is missing.
+- **Show status and usage in the footer**: appears on every enabled CLI, and controls its capsule in
+  the footer — the mascot that lights up with the service's state and the usage percentage. Turned
+  off, the CLI still creates agents normally; it only leaves the footer. All come turned on.
 
 An enabled CLI starts appearing in the three places where an agent is born: in `⌘K`, with one new
 agent entry per CLI, on the command bar and in voice, which accepts the spellings transcription
@@ -42,9 +45,25 @@ produces for their names.
 - **Registering installations** asks for a `.claude` folder, under **Claude installations**, on the
   same screen. An agent picks among them at creation and in the panel's context menu. See
   [accounts and profiles](contas-e-perfis).
-- **opencode's model is chosen inside it**: the models it runs depend on the accounts you logged into,
-  and the canvas sends it no model at all. On the others, the canvas's default model is chosen in
+- **opencode's and omp's models are chosen inside them**: the models they run depend on the accounts
+  you logged into, and the canvas sends them no model at all. omp asks for that login once, by
+  running `omp` in a terminal. On the others, the canvas's default model is chosen in
   [project settings](ajustes-projeto).
+- **Cursor also runs models from several houses** — Composer, Claude, GPT, Grok, Kimi — but the
+  account is a single one and the list is its own, so the canvas's default model applies to it just
+  like to the others.
+- **While it works** shows up on the Claude Code row and applies only to it, because it is the only
+  one that lets that text be replaced. The menu has three options:
+  - **Canvas tips**, the factory setting: in place of the word it used to show while thinking
+    ("Cogitating…"), an app shortcut or something it can do. The keys are yours, including the ones
+    you changed under **Settings → Shortcuts**.
+  - **Claude's words**: its own factory ones, with nothing from the canvas.
+  - **My phrases**, which brings up **Write…** next to it: one phrase per line, and **Bring the
+    canvas ones** appends the factory ones to what you already wrote. With no phrases at all, it
+    goes back to its own words.
+
+  A short phrase shows on the clock line, next to the token counter; a long one, on the line below,
+  from the second request of the conversation onwards.
 
 ## Switching an agent's CLI
 

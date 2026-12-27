@@ -34,17 +34,25 @@ Um agente cria outros agentes no canvas, um painel por agente, com terminal pró
 
 - **Ler um agente**: a tarefa que ele recebeu, o que já fez e o que disse por último. Qualquer agente
   do projeto pode ler qualquer outro.
-- **Listar os agentes do projeto**: os que estão na tela e os que foram dispensados, com a última
-  missão de cada um.
+- **Listar os agentes do projeto**: os abertos (na tela ou na estante, com a área de cada um) e os
+  que foram fechados, com a última missão de cada um.
 
 ## Falar com os colegas
 
-A mensagem só alcança quem tem vínculo: quem o agente trouxe, e quem o trouxe.
+Por padrão, a mensagem só alcança quem tem vínculo: quem o agente trouxe, e quem o trouxe. Com
+**Conversa livre entre agentes** ligada em Configurações → Agentes, ela alcança qualquer agente do
+projeto, em qualquer área. Ver [ajustes dos agentes](ajustes-agentes).
 
 - **É por aí que o resultado volta.** Um agente que recebeu tarefa de outro responde por essa via ao
   terminar, inclusive quando deu errado.
 - A mensagem carrega um resumo curto e o caminho dos arquivos produzidos, não o conteúdo deles.
-- Nenhum agente manda tarefa para quem ele não trouxe.
+- **Quem manda diz se quer resposta.** Quando o que você pediu depende de algo que volta do outro
+  agente, ele pede resposta, e o outro responde uma vez. Quando é só um aviso, o outro não responde,
+  nem para agradecer. Uma resposta nunca pede outra resposta.
+- **Um agente minimizado recebe** como qualquer outro, e começa a trabalhar sem sair da estante.
+- **Um agente fechado não recebe.** Quando você pede para falar com ele, o agente o traz de volta à
+  tela, com a conversa inteira, e a mensagem sai quando ele estiver pronto.
+- Com a conversa livre desligada, nenhum agente manda tarefa para quem ele não trouxe.
 
 ## Dispensar
 

@@ -57,9 +57,9 @@ Remover apaga o arquivo do disco e não tem volta. Para parar de usar uma skill 
 
 ## O que cada servidor custa
 
-- **HTTP**: o servidor é compartilhado e não custa processo nenhum por agente.
-- **Processo**: sobe um processo por agente, com cerca de 60 MB cada. Com seis agentes na tela, são
-  seis processos daquele servidor.
+- **HTTP**: o servidor é remoto e não sobe processo nenhum.
+- **Processo**: sobe na sua máquina, com cerca de 60 MB. No Claude Code, um só atende todos os agentes,
+  menos os que controlam navegador ou tela, que sobem um por agente. Veja [ajustes · MCP](ajustes-mcp).
 
 O servidor MCP do próprio CanvasCode fica fora dessa conta: é um só, dentro do app, compartilhado por
 todos os agentes.

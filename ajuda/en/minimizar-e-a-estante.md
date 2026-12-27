@@ -22,6 +22,8 @@ Two exceptions:
   hide button, which puts the panel back out of your sight without shutting anything down. See
   [the Initiatives panel](painel-iniciativas).
 
+By voice: *"minimize Perseu"* puts a panel away, and *"take Perseu off the shelf"* brings it back.
+
 ## Opening the shelf
 
 - **⌘⇧E**, which also closes it.

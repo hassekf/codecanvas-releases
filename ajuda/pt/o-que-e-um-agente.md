@@ -40,6 +40,16 @@ permissão**, ligado por padrão. Desligado, o CLI volta a pedir licença antes 
 agente fica no estado de espera enquanto o pedido não for respondido, e você é avisado. O menu **Modo
 de permissão** só aparece com ele desligado. Veja [ajustes do projeto](ajustes-projeto).
 
+## Modelo
+
+Em **Como os agentes nascem**, o menu **Modelo** tem uma linha para cada CLI ligado no app que aceita a
+escolha: Claude Code, Codex, Grok e Cursor.
+
+- **O padrão da conta**: o app não escolhe nada, e vale o modelo configurado no próprio CLI.
+- **Um modelo da lista**: os próximos agentes daquele CLI neste projeto nascem nele.
+- **Um modelo que deixou de existir** não é usado: aparece um aviso ao lado, e o agente nasce no
+  padrão da conta.
+
 ## O navegador dele
 
 Um agente pode abrir um navegador no canvas, e aquele painel pertence a ele: nenhum outro agente

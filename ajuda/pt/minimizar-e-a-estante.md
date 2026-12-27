@@ -22,6 +22,8 @@ Duas exceções:
   há o de ocultar, que devolve o painel para fora da sua vista sem encerrar nada. Veja
   [o painel de Iniciativas](painel-iniciativas).
 
+Por voz: *"minimiza o Perseu"* guarda um painel, e *"tira o Perseu da estante"* o traz de volta.
+
 ## Abrir a estante
 
 - **⌘⇧E**, que também fecha.

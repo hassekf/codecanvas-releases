@@ -26,8 +26,10 @@ panel, terminal y nombre propios, y cada uno puede ser de un programa de agente 
 - **Quien los abrió es despertado una vez**, cuando todos los agentes de ese pedido hayan respondido.
 - **Quien los abrió puede despedir** a los agentes que trajo. El panel desaparece y la memoria queda
   guardada.
-- **Nadie manda en un agente que no trajo.** Un agente puede leer lo que otro recibió, lo que ya hizo
-  y lo que dijo por último, pero solo conversa con quien lo trajo o con quien él trajo.
+- **Nadie manda en un agente que no trajo**, a menos que actives **Conversación libre entre agentes**
+  en Configuración → Agentes. Desactivada, un agente puede leer lo que otro recibió, lo que ya hizo y
+  lo que dijo por último, pero solo conversa con quien lo trajo o con quien él trajo. Activada,
+  cualquier agente del proyecto conversa con cualquier otro.
 
 ## Los paneles de subagente
 

@@ -22,6 +22,8 @@ Dos excepciones:
   hay uno de ocultar, que devuelve el panel fuera de tu vista sin cerrar nada. Ver
   [el panel de Iniciativas](painel-iniciativas).
 
+Por voz: *"minimiza a Perseu"* guarda un panel, y *"saca a Perseu del estante"* lo trae de vuelta.
+
 ## Abrir el estante
 
 - **⌘⇧E**, que también lo cierra.

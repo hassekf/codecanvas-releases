@@ -43,6 +43,10 @@ escolhido vale para todos os temas; a cena escolhida vale só para o tema em vig
 
 O vídeo pausa sozinho quando a janela fica escondida atrás de outro app ou é minimizada.
 
+Ele também para no quadro em que está **enquanto algum agente trabalha**, e volta quando todos
+terminam. Vale para o vídeo e o GIF que você escolheu. Para o fundo nunca parar, desligue **Pausar o
+fundo enquanto os agentes trabalham** em **Configurações → Interface**.
+
 ## O véu
 
 O controle **Escuridão do véu** decide o quanto o fundo é atenuado para o texto dos painéis

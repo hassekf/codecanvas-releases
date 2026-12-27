@@ -33,6 +33,8 @@ As regras são fixas, sem modelo nenhum decidindo:
 - **Qualquer outra frase**: vai para o agente selecionado. Com um único agente no canvas, vai para
   ele.
 - **Com [a conversa escrita](a-nina-por-texto) aberta**: cai no campo dela.
+- **Com [um painel do Telegram](painel-telegram) selecionado**, mostrando uma conversa: cai na caixa
+  de texto dela, sem enviar. O Enter é seu.
 
 O nome é reconhecido ignorando acento e maiúscula. A janelinha do ditado mostra o destino ao lado do
 texto, ou "sem destino" quando não há para quem mandar. **Um arquivo selecionado no canvas viaja junto

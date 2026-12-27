@@ -44,6 +44,10 @@ El estilo elegido vale para todos los temas; la escena elegida vale solo para el
 
 El vídeo se pausa solo cuando la ventana queda escondida tras otra app o se minimiza.
 
+También se detiene en el cuadro actual **mientras algún agente trabaja**, y vuelve cuando todos
+terminan. Vale igual para el vídeo o GIF que elegiste. Para que el fondo no se detenga nunca, desactiva
+**Pausar el fondo mientras los agentes trabajan** en **Ajustes → Interfaz**.
+
 ## El velo
 
 El control **Oscuridad del velo** decide cuánto se atenúa el fondo para que el texto de los paneles

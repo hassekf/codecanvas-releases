@@ -17,6 +17,8 @@ title bar, and it stays where you left it, in either mode of the desk.
   is already stored. See [the gallery](painel-galeria).
 - **An agent**, when generating an image you asked for: it appears in free space near that agent's
   panel. See [the agent designs and generates](o-agente-desenha-e-gera).
+- **An agent**, when pasting an image that already exists: a file in the project, a file in any
+  folder on the computer, or a web address. Just say where it is.
 
 The file is copied into the app. The image does not point at the source folder, and it is not written
 inside the project folder: deleting the original later does not remove the image from the canvas.

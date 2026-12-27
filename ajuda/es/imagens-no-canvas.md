@@ -17,6 +17,8 @@ cabecera y se queda donde la dejaste, en cualquiera de los dos modos del escrito
   imagen ya guardada. Ver [la galería](painel-galeria).
 - **Un agente**, al generar una imagen que pediste: nace en espacio libre cerca de su panel. Ver
   [el agente diseña y genera](o-agente-desenha-e-gera).
+- **Un agente**, al pegar una imagen que ya existe: un archivo del proyecto, un archivo de cualquier
+  carpeta del ordenador, o una dirección de internet. Basta con decir dónde está.
 
 El archivo se copia dentro de la app. La imagen no apunta a la carpeta de origen y no se guarda
 dentro de la carpeta del proyecto: borrar el original después no quita la imagen del lienzo.
