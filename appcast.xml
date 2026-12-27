@@ -3,30 +3,19 @@
     <channel>
         <title>codeCanvas</title>
         <item>
-            <title>1.70.0</title>
-            <pubDate>Sat, 26 Dec 2026 22:04:11 -0300</pubDate>
-            <sparkle:version>202612262155</sparkle:version>
-            <sparkle:shortVersionString>1.70.0</sparkle:shortVersionString>
+            <title>1.71.0</title>
+            <pubDate>Sun, 27 Dec 2026 12:43:51 -0300</pubDate>
+            <sparkle:version>202612271235</sparkle:version>
+            <sparkle:shortVersionString>1.71.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul>
-  <li><b>A barra da esquerda agora mostra o que precisa de você.</b> No topo ficam as perguntas, as permissões e as PRs prontas, cada uma com o botão do próximo passo. Embaixo, o que anda sozinho, com uma palavra sobre o momento. Prefere separar por área de trabalho? É um clique no alto da barra.</li>
-  <li><b>Você mergeia sabendo por quê.</b> Abra um trabalho e veja o que foi conferido: checagens, revisão, comentários, conflitos e se o agente deixou algo rodando. O botão de merge só aparece com tudo certo, e o app confere de novo na hora do clique.</li>
-  <li><b>Agente esperando os testes não é mais agente parado.</b> A barra diz o que ele está esperando, e nada dele é mergeado até ele voltar.</li>
-  <li><b>Suas PRs sem agente também aparecem.</b> Mesmo as que só existem no GitHub. Um clique em “Chamar agente” e alguém passa a cuidar dela: vê em que pé está, segue com o que falta ou pergunta a você.</li>
-  <li><b>Trabalho que entrou sai da frente.</b> Depois do merge, inclusive por squash, ele vai para os entregues do dia, com a opção de limpar a pasta.</li>
-  <li><b>O agente cuida da PR até ela entrar, sem você pedir.</b> Checagem que falha, comentário novo, alteração pedida ou conflito acordam o agente que abriu a PR. Se depois de cinco tentativas ela continuar com problema, ele para e o app chama você.</li>
-  <li><b>Merge automático, se você quiser.</b> Em Editar canvas › Agentes, o app pode mergear sozinho quando está tudo verde, só nas branches de destino que você escolher: <code>stage</code> entra sozinha, <code>main</code> espera o seu clique. Dá também para dispensar a aprovação obrigatória, se você tem essa permissão no repositório.</li>
-  <li><b>O backport do hotfix também é acompanhado.</b> O app confere se a automação abriu a PR, avisa quando ela não aparece e cuida dela do mesmo jeito. O rótulo e o nome da branch são os do seu projeto.</li>
-  <li><b>Depois do merge, o agente arruma a casa.</b> Ele segue os passos de limpeza que você escreveu para o projeto, remove a pasta de trabalho, e você recebe um aviso quando termina.</li>
-  <li><b>O fundo animado descansa enquanto os agentes trabalham.</b> Ele para no quadro em que está e volta quando todos terminam. Prefere que nunca pare? Está nos Ajustes.</li>
-  <li><b>Agente parado há uma hora dorme sozinho.</b> A memória volta para a máquina e a conversa continua lá: um clique, ou uma mensagem, e ele acorda de onde parou. Quem deixou um comando rodando não dorme. Dá para mudar o tempo ou desligar em Ajustes › Agentes.</li>
-  <li><b>Um servidor MCP para todos os agentes.</b> Cada servidor local sobe uma vez só e atende todo mundo, em vez de uma cópia por agente. Navegador e tela continuam separados, para ninguém mexer na aba do outro. Dá para escolher, servidor a servidor, na aba MCP do projeto.</li>
-  <li><b>Projeto novo começa leve.</b> Os servidores MCP que rodam na sua máquina não entram mais sozinhos em todo projeto: você liga só os que ele usa, em Editar canvas › MCP.</li>
-  <li><b>Recarregar agente.</b> Ligou um servidor MCP com o agente já aberto? Clique com o botão direito no painel e recarregue: ele volta na mesma conversa, já enxergando a ferramenta nova.</li>
-  <li><b>Escolha o modelo de cada ferramenta de agente.</b> Em Editar canvas › Agentes há um menu para o Claude, o Codex, o Grok e o Cursor, e modelo novo do Codex aparece sozinho na lista. Sem escolher nada, cada um abre no modelo que você já configurou nele.</li>
+  <li><b>Leia do que se trata a PR sem sair da barra.</b> O título aparece inteiro, com o começo da descrição logo abaixo. Um clique em “Ler a descrição” abre o texto todo.</li>
+  <li><b>Chame quem já está aberto.</b> Ao lado de “Chamar agente”, a seta entrega a PR a um agente que já está no canvas, em vez de criar outro.</li>
+  <li><b>Dá para ver quando é um CanvaBot.</b> Na barra, o trabalho de um CanvaBot aparece com o rosto e o nome dele. Rotinas e iniciativas também se identificam.</li>
+  <li><b>Merge esquecido no meio tem nome.</b> Em vez de centenas de arquivos fora de commit, a barra diz que há um merge pela metade naquela pasta.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.70.0.dmg" length="94282210" type="application/octet-stream" sparkle:edSignature="2EGim+Cs9Yilcu9S76BQani4tVwL/fgp+AcygpiBxFzxti3yhTEBitKO2z+y5ZrC8VQXpkCK3G9V1jaxAZUvAQ=="/>
+            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.71.0.dmg" length="94505974" type="application/octet-stream" sparkle:edSignature="JCcwwNQYZM9g0fOddswkRB8+e2MlZvUY9j0GdycgNjUFg9vhYBy9ioZcXsJ1Mt7HXX8ponkBddIVQ+ttkxT6AA=="/>
         </item>
     </channel>
 </rss>
