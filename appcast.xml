@@ -3,19 +3,18 @@
     <channel>
         <title>codeCanvas</title>
         <item>
-            <title>1.71.0</title>
-            <pubDate>Sun, 27 Dec 2026 12:43:51 -0300</pubDate>
-            <sparkle:version>202612271235</sparkle:version>
-            <sparkle:shortVersionString>1.71.0</sparkle:shortVersionString>
+            <title>1.72.0</title>
+            <pubDate>Mon, 28 Dec 2026 16:01:37 -0300</pubDate>
+            <sparkle:version>202612281551</sparkle:version>
+            <sparkle:shortVersionString>1.72.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul>
-  <li><b>Leia do que se trata a PR sem sair da barra.</b> O título aparece inteiro, com o começo da descrição logo abaixo. Um clique em “Ler a descrição” abre o texto todo.</li>
-  <li><b>Chame quem já está aberto.</b> Ao lado de “Chamar agente”, a seta entrega a PR a um agente que já está no canvas, em vez de criar outro.</li>
-  <li><b>Dá para ver quando é um CanvaBot.</b> Na barra, o trabalho de um CanvaBot aparece com o rosto e o nome dele. Rotinas e iniciativas também se identificam.</li>
-  <li><b>Merge esquecido no meio tem nome.</b> Em vez de centenas de arquivos fora de commit, a barra diz que há um merge pela metade naquela pasta.</li>
+  <li><b>As PRs do mesmo agente andam juntas.</b> Na barra de trabalhos, elas ficam ligadas por um fio, debaixo do nome dele. O que precisa de você aparece sempre; o resto se recolhe em “Mais 4”.</li>
+  <li><b>Um pedido para várias PRs.</b> Três ou mais com o mesmo problema viram um cartão, e um clique em “Resolver” pede todas ao agente.</li>
+  <li><b>PR que espera outra diz isso.</b> Se uma PR já está trazendo a base para outra, a segunda aparece como “espera a de cima”, em vez de pedir que você resolva o conflito.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.71.0.dmg" length="94505974" type="application/octet-stream" sparkle:edSignature="JCcwwNQYZM9g0fOddswkRB8+e2MlZvUY9j0GdycgNjUFg9vhYBy9ioZcXsJ1Mt7HXX8ponkBddIVQ+ttkxT6AA=="/>
+            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.72.0.dmg" length="91913653" type="application/octet-stream" sparkle:edSignature="/RT0B2ITSQXI/zgnBpWJGkwueS0wymvKwYKR6IXd2V1eLi4fEgGdtQR6NgZpe4lPiwyFJjeQAQoHX77HBpg8CA=="/>
         </item>
     </channel>
 </rss>
