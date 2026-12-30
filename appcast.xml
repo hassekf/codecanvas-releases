@@ -3,18 +3,16 @@
     <channel>
         <title>codeCanvas</title>
         <item>
-            <title>1.72.0</title>
-            <pubDate>Mon, 28 Dec 2026 16:01:37 -0300</pubDate>
-            <sparkle:version>202612281551</sparkle:version>
-            <sparkle:shortVersionString>1.72.0</sparkle:shortVersionString>
+            <title>1.72.1</title>
+            <pubDate>Tue, 29 Dec 2026 21:56:26 -0300</pubDate>
+            <sparkle:version>202612292147</sparkle:version>
+            <sparkle:shortVersionString>1.72.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.1</sparkle:minimumSystemVersion>
             <description><![CDATA[<ul>
-  <li><b>As PRs do mesmo agente andam juntas.</b> Na barra de trabalhos, elas ficam ligadas por um fio, debaixo do nome dele. O que precisa de você aparece sempre; o resto se recolhe em “Mais 4”.</li>
-  <li><b>Um pedido para várias PRs.</b> Três ou mais com o mesmo problema viram um cartão, e um clique em “Resolver” pede todas ao agente.</li>
-  <li><b>PR que espera outra diz isso.</b> Se uma PR já está trazendo a base para outra, a segunda aparece como “espera a de cima”, em vez de pedir que você resolva o conflito.</li>
+  <li><b>O seu pedido vale mais que as regras do app.</b> Se você manda o agente fazer o merge, ele faz, em vez de responder que o app não deixa. Sem um pedido seu, ele continua sem integrar nada sozinho. Vale para os agentes abertos depois da atualização.</li>
 </ul>
 ]]></description>
-            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.72.0.dmg" length="91913653" type="application/octet-stream" sparkle:edSignature="/RT0B2ITSQXI/zgnBpWJGkwueS0wymvKwYKR6IXd2V1eLi4fEgGdtQR6NgZpe4lPiwyFJjeQAQoHX77HBpg8CA=="/>
+            <enclosure url="https://fls-a24afedb-901a-4345-bf2b-b15b8ad195c7.laravel.cloud/releases/codeCanvas-1.72.1.dmg" length="91913982" type="application/octet-stream" sparkle:edSignature="oX2GoYlKV3BzmKyJAORFv8BoDKXbv/6Km9c3i+fnxNdS7m+Dw7Tphy4pCrJFXMHzRGFJWy6XpRidAzDcr4/1Aw=="/>
         </item>
     </channel>
 </rss>
